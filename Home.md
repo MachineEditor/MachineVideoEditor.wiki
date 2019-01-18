@@ -1,1 +1,1 @@
-Welcome to the MachineVideoEditor wiki!
+Welcome to the Machine Video Editor wiki!
