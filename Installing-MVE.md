@@ -5,8 +5,11 @@
 
 ### Installing needed dependencies:
 When you first run MVE you will be asked to install **needed dependencies**
+
 Either click "Yes" now, or at a later time go to Help > Install Dependencies
+
 You will be presented with a window that has **Install**, **Update**, **Remove**, and **Close** options.
+
 Clicking **Install** will start the process of installing needed dependencies for you.
 Once it is done you will see a message like this:
 and at that time you can click **Close**
