@@ -22,4 +22,4 @@ At this time, you should probably show your MVE where your DFL is installed.
 To do that, go to **File > Settings** and under "DFL build folder" use your explorer / window manager to point to the correct directory.
 
 
-**Congratulations, you are now ready to use MVE! :) **
+**Congratulations, you are now ready to use MVE!** :) 
