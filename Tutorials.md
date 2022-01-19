@@ -36,16 +36,16 @@ Check the useful Timestamps in the video's description
 **Basics explained:**
 1. open your project directory (File > Open Folder)
 2. open your faces/heads
-3. load your embedded data (Detection Management > set to Face > Import face data)
+3. load your embedded data (Detection Management > set to Face > **Import face data**)
 4. click to show XSeg masks
 5. find an image with problematic masks and open Face Editor (switch to Segmentation if it is at Landmarks)
 6. use Drawing Brush and/or Erase Brush and/or other tools to apply needed changes
 7. repeat for other problematic masks as needed
 8. click **Embed Mask Polygons** to save your changes
-9. select where your Xseg model is and click Train XSeg
+9. select where your Xseg model is and click **Train XSeg**
 10. follow on screen prompts
 11. once you're happy with how trained masks look in the preview end training to save the model
-12. click to Apply XSeg in MVE - that will save the newly trained masks on your faces/heads
+12. click **Apply XSeg** in MVE - that will save the newly trained masks on your faces/heads
 13. if needed, repeat steps 3 to 12 again
 <br/>
 
