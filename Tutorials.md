@@ -26,8 +26,9 @@ Check the useful Timestamps in the video's description
 **Links:**
 * [Text Guide on Google Docs](https://docs.google.com/document/d/1RS2LIw2DhMAhZxXyn3yG4FHrOKsU8Hg5hjg5O4Ual7Q/)
 * [Video showcasing  Segmentation Editor](https://streamable.com/8yii4y)
+<br/>
 
-### Random useful notes
+# Random useful notes
  - unlisted shortcuts: delete selected images can with done with a DEL key and you can close the seg/align editor with ESC
  - align/seg editor has full shortcut support listed in the tooltips and from the latest version they can be reassigned
  - above images there are 2 buttons 1 is add to selection from start or last selected to current, other is unselect all 
