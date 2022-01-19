@@ -1,4 +1,6 @@
-Here we'll attempt to explain some of the MVE's functionality. Plan is to expand this page in the future with more examples.
+Here we'll attempt to explain some of the MVE's functionality.
+
+Plan is to expand this page in the future with more examples.
 <br/>
 
 # _MVE from scratch_ tutorial
@@ -26,6 +28,10 @@ Check the useful Timestamps in the video's description
 **Links:**
 * [Text Guide on Google Docs](https://docs.google.com/document/d/1RS2LIw2DhMAhZxXyn3yG4FHrOKsU8Hg5hjg5O4Ual7Q/)
 * [Video showcasing  Segmentation Editor](https://streamable.com/8yii4y)
+<br/>
+
+# Blur Sort
+* Short video showcasing blur sort combined with grouping by yaw to sort same facial features (not perfect, but can help: https://streamable.com/lubtab
 <br/>
 
 # Random useful notes
