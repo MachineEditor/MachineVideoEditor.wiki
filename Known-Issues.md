@@ -6,9 +6,9 @@ Here you'll find the known issues in MVE for versions so far
 [fixed in 0.8.0]
 * Plugin installation and use from MVE not working
 > install those tools separately <br/>
-[fixed in 0.8.0]
+[partially fixed in 0.8.0]
 
 ## 0.7.8
 * Plugin installation and use from MVE not working
 > install those tools separately <br/>
-[fixed in 0.8.0]
+[partially fixed in 0.8.0]
