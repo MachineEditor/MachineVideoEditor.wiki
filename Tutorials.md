@@ -1,6 +1,9 @@
-Here we'll attempt to explain some of the MVE's functionality.
+**Here we'll attempt to explain some of the MVE's functionality.**
 
-Plan is to expand this page in the future with more examples.
+**Plan is to expand this page in the future with more examples.**
+
+***
+
 <br/>
 
 # _MVE from scratch_ tutorial
