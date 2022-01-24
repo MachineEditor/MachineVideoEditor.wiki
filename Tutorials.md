@@ -1,16 +1,16 @@
 **Here we'll attempt to explain some of the MVE's functionality.**
 
-**Plan is to expand this page in the future with more examples.**
+The plan is to expand this page in the future with more examples.
 
 ***
 
-# _MVE from scratch_ tutorial
+## _MVE from scratch_ tutorial
 [Machine Video Editor: From Scratch Tutorial](https://www.youtube.com/watch?v=1lhtGVnom9A), video by  Jackmjedi <br/>
 Check the useful Timestamps in the video's description
 
 ***
 
-# Video Extractor
+## Video Extractor
 Video extractor or video editor is used primarily for video slicing and video data extraction.  
 To access this component left click on a video file in the project tree.
 
@@ -20,7 +20,7 @@ To access this component left click on a video file in the project tree.
 
 ***
 
-# Set Creator
+## Set Creator
 Set creator is a tool for set creation and analysis.
 
 **Links:**
@@ -29,14 +29,14 @@ Set creator is a tool for set creation and analysis.
 
 ***
 
-# Segmentation Editor
+## Segmentation Editor
 **Links:**
 * [Text Guide on Google Docs](https://docs.google.com/document/d/1RS2LIw2DhMAhZxXyn3yG4FHrOKsU8Hg5hjg5O4Ual7Q/)
 * [Video showcasing  Segmentation Editor](https://streamable.com/8yii4y)
 
 ***
 
-# Fixing XSeg workflow
+## Fixing XSeg workflow
 * Short video (at x4 speed) showcasing how to fix your XSeg masks: https://streamable.com/no5qhz
 
 **Basics explained:**
@@ -56,11 +56,11 @@ Set creator is a tool for set creation and analysis.
 
 ***
 
-# Blur Sort
+## Blur Sort
 * Short video showcasing blur sort combined with grouping by yaw to sort same facial features (not perfect, but can help: https://streamable.com/lubtab
 <br/>
 
-# Random useful notes
+## Random useful notes
  - unlisted shortcuts: delete selected images can with done with a DEL key and you can close the seg/align editor with ESC
  - align/seg editor has full shortcut support listed in the tooltips and from the latest version they can be reassigned
  - above images there are 2 buttons 1 is add to selection from start or last selected to current, other is unselect all 
