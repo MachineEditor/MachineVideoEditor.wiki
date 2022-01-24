@@ -14,3 +14,17 @@ Opening a set folder with the set creator will set that set as a base compare se
 ## Links
 * [Video showcasing Set Creator](https://streamable.com/kx7q2x)
 
+## Main sidenav
+Main sidenav is used for setting sets used for comparison. There are 3 ways of importing data.
+
+**Set importing**  
+1. Default way is importing from current database, application will list all folders tagged as face
+2. Browsing an external project with a database, opening the database will list its face directories.
+3. Directory with embedded face data, browse the directory and embedded face data is auto loaded.
+
+When loading data from the project database, if you the loading bar it means some data is missing, to fix it open that project directory, reimport the face data and save the new data.
+
+When a face directory is added it will be available in the “Set directory list”, choose a directory from the drop list. When there are 2 face sets opened you can use press the Toggle graph button to open the set compare graph.
+
+## Set compare graph
+![Set compare graph](images/set_creator/set_compare_graph.png)
