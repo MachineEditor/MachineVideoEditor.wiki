@@ -22,7 +22,7 @@ To access this component left click on a video file in the project tree.
 
 # Set Creator
 **Links:**
-* [Text Guide on Google Docs](https://docs.google.com/document/d/1Wh3Px_WiQYBzVw_Jz5HFT0xG2Y5ZQSKjxLNs7uJBJfE/)
+* For more information check out its dedicated page on this wiki: https://github.com/MachineEditor/MachineVideoEditor/wiki/Set-Creator
 * [Video showcasing Set Creator](https://streamable.com/kx7q2x)
 
 ***
