@@ -39,7 +39,7 @@ To access this component left click on a video file in the project tree.
 
 **Basics explained:**
 1. open your project directory (File > Open Folder)
-2. open your faces/heads
+2. open your faces/heads (left click on Open Images in the project tree)
 3. load your embedded data (Detection Management > set to Face > **Import face data**)
 4. click to show XSeg masks
 5. find an image with problematic masks and open Face Editor (switch to Segmentation if it is at Landmarks)
