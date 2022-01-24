@@ -54,3 +54,4 @@ Block - removes any mask on the main mask where the filter masks overlays it
 ## Importing generated masks for editing
 Toggle show generated masks to view XSeg generated masks. If there is a mask available the “load generated mask” button will get enabled. Clicking it will import the mask a editable mask.  
 ![Mask Importing](images/segmentation/importing_mask.png)  
+> for more on working with XSeg check [this wiki article](https://github.com/MachineEditor/MachineVideoEditor/wiki/Tutorials#fixing-xseg-workflow)
