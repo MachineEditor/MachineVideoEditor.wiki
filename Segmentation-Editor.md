@@ -24,3 +24,13 @@ There are 4 ways for segmenting an image:
 * Zoom image - mouse wheel over image
 * Move image - hold middle mouse button over image
 
+## Segmentation filters
+Segmentation filters is a list of filters that can remove or add part of the segmentation mask.  
+There are 3 default filters:  
+1. **load** which contains the previous saved mask
+2. segmentation model and its options are shown in the segmentation panel
+3. draw filter mask
+
+Filters are calculated going from top to bottom, filter ordering can be changed via drag-and-drop, like in this picture  
+![Filter drag and drop](images/segmentation/filter_ordering.png)  
+
