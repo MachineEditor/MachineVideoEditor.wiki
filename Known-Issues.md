@@ -10,6 +10,7 @@ example: `"codeFolder":"DFDNet\project","pluginType":"container","configFilePath
 > select that frame and do "Permanently remove selected" to remove any deleted face
 * not an issue, but additional logic on helper window location is required
 > added in 0.8.1
+ <br/>
 
 ## 0.7.9
 * When exporting faces from Frames using MVE, faces have wrong parent name in metadata
@@ -18,8 +19,10 @@ example: `"codeFolder":"DFDNet\project","pluginType":"container","configFilePath
 * Plugin installation and use from MVE not working
 > install those tools separately <br/>
 [partially fixed in 0.8.0]
+ <br/>
 
 ## 0.7.8
 * Plugin installation and use from MVE not working
 > install those tools separately <br/>
 [partially fixed in 0.8.0]
+ <br/>
