@@ -6,7 +6,7 @@ To access this component left click on a video file in the project tree.
 
 ### Notes
 * Video player and extractor are limited in formats and codecs they can extract from and/or play to the ones that work in Chrome web browser (h264, VP8, and similar) 
-* If you want the extracted frames to be formatted as a numerical sequence (ie 00001.png, 00002.png, etc) you need to go into File settings and change the padding at the bottom to 5 or the length of files you want. This should be automatically set for new users, don’t forget to set the same when using a rename function.
+* If you want the extracted frames to be formatted as a numerical sequence (ie 00001.png, 00002.png, etc) you need to go into File settings and change the padding at the bottom to 5 or the length of files you want. This should be automatically set for new users, don’t forget to set the same when using a rename function.  
 ![padding](images/video_extractor/cut_copy.png)
 
 ### Keybindings
@@ -33,7 +33,7 @@ Segments are parts of the video a user can determine for later extraction video 
 Scene bar shows detected video scenes.  
 Scenes are detected with [PySceneDetect](https://pyscenedetect.readthedocs.io/en/latest/) tool that is in the external directory in the editor.  
 
-Scenes track info is displayed when there is at least one scene detected and they can be saved or loaded from the project database. Scenes are differently color coded and setup is done through scene sidenav while navigation is done through a control under the scene track. You can’t directly extract a scene but you can add it to segments which allow extraction.
+Scenes track info is displayed when there is at least one scene detected and they can be saved or loaded from the project database. Scenes are differently color coded and setup is done through scene sidenav while navigation is done through a control under the scene track. You can’t directly extract a scene but you can add it to segments which allow extraction.  
 ![Scene Bar](images/video_extractor/scene_bar.png)
 
 ### Main sidenav
