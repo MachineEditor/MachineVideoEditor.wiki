@@ -15,8 +15,8 @@ Video extractor or video editor is used primarily for video slicing and video da
 To access this component left click on a video file in the project tree.
 
 **Links:**
-* For more information check out its dedicated page on this wiki: [Video showcasing the use of Video Extractor](https://streamable.com/6u5waw)
-* [Text Guide on Google Docs](https://docs.google.com/document/d/1OzSN-vHsdTWQtS9jDI0QSYlDbfPPhjgVh9W6WIx1oHs/)
+* For more information check out its dedicated page on this wiki: https://github.com/MachineEditor/MachineVideoEditor/wiki/Video-Extractor  
+* [Video showcasing the use of Video Extractor](https://streamable.com/6u5waw)
 
 ***
 
