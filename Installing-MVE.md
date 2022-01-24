@@ -5,15 +5,15 @@
 
 ## Installing needed dependencies
 When you first run MVE you will be asked to install **needed dependencies**
-![prompt](images/prompt.png) <br/>
+![prompt](images/install/prompt.png) <br/>
 Either click "Yes" now, or at a later time go to **Help > Install Dependencies**
 
 You will be presented with a window that has **Install**, **Update**, **Remove**, and **Close** options.
-![options](images/options.png) <br/>
+![options](images/install/options.png) <br/>
 Clicking **Install** will start the process of installing needed dependencies for you.
 
 You will know everything is done once you get a message that a _conda_ environment was set up:
-![done](images/done.png) <br/>
+![done](images/install/done.png) <br/>
 and at that time you can click **Close**
 
 ## Linking DFL
