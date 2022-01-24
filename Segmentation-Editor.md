@@ -1,4 +1,4 @@
-**Segmentation editor is used for drawing segmentation face masks.**  
+**Segmentation editor is used for drawing and editing segmentation face masks.**  
 There are 4 ways for segmenting an image:
 1. manual drawing
 2. landmark masks
