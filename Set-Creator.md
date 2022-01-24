@@ -27,6 +27,7 @@ When loading data from the project database, if you the loading bar it means som
 When a face directory is added it will be available in the “Set directory list”, choose a directory from the drop list. When there are 2 face sets opened you can use press the Toggle graph button to open the set compare graph.
 
 ## Set compare graph
+
 ![Set compare graph](images/set_creator/set_compare_graph.png)
 
 Graph shows face angle distributions over pitch and yaw.Hovering with over a rectangle angle group a mouse shows a tooltip with group information. By clicking on the group with filters those faces in the face containers, clicking again will remove the filter.
@@ -39,6 +40,7 @@ Teal - lighter teal color is more src than dst face are in the angle group
 If there is a single set on the graph the lighter the color is, the more faces are in that angle group.
 
 **Bottom bar**
+
 ![Bottom Bar](images/set_creator/bottom_bar.png)
 
 Buttons from left to right:
