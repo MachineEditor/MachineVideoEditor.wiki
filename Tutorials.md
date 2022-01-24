@@ -61,7 +61,8 @@ https://github.com/MachineEditor/MachineVideoEditor/wiki/Segmentation-Editor
 ***
 
 ## Blur Sort
-* Short video showcasing blur sort combined with grouping by yaw to sort same facial features (sort is not perfect, but it can help): https://streamable.com/lubtab
+* Short video showcasing blur sort combined with grouping by yaw to sort same facial features (sort is not perfect, but it can help):  
+https://streamable.com/lubtab
 <br/>
 
 ## Random useful notes
