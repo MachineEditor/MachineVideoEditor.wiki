@@ -51,5 +51,6 @@ Filter buttons going from left to right
 Add - sets the mask on the main mask where the filter has a mask
 Block - removes any mask on the main mask where the filter masks overlays it
 
-## Importing generated mask as editable
-
+## Importing generated masks for editing
+Toggle show generated masks to view XSeg generated masks. If there is a mask available the “load generated mask” button will get enabled. Clicking it will import the mask a editable mask.  
+![Mask Importing](images/segmentation/importing_mask.png)  
