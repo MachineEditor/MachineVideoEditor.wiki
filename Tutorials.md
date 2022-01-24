@@ -21,6 +21,8 @@ To access this component left click on a video file in the project tree.
 ***
 
 # Set Creator
+Set creator is a tool for set creation and analysis.
+
 **Links:**
 * For more information check out its dedicated page on this wiki: https://github.com/MachineEditor/MachineVideoEditor/wiki/Set-Creator
 * [Video showcasing Set Creator](https://streamable.com/kx7q2x)
