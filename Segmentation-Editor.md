@@ -28,9 +28,28 @@ There are 4 ways for segmenting an image:
 Segmentation filters is a list of filters that can remove or add part of the segmentation mask.  
 There are 3 default filters:  
 1. **load** which contains the previous saved mask
-2. segmentation model and its options are shown in the segmentation panel
-3. draw filter mask
+2. **segmentation** model and its options are shown in the segmentation panel
+3. **poly-draw** filter mask
 
 Filters are calculated going from top to bottom, filter ordering can be changed via drag-and-drop, like in this picture  
 ![Filter drag and drop](images/segmentation/filter_ordering.png)  
+
+### Filter buttons
+Filter buttons going from left to right  
+* Show individual layer filter mask
+* Toggle disable/enable filter mask
+* Open edit form, disabled for filter without options or with options already displayed in the segmentation window
+* Remove filter
+
+### Filter types
+* **Color filter** - filter a HSL color range (early implementation)
+* **Landmark filter** - mask generated from a set of landmark points
+* **Segmentation filter** - mask generated with a segmentation model
+
+### Filter Operations
+![Filter Operations](images/segmentation/filter_operations.png)  
+Add - sets the mask on the main mask where the filter has a mask
+Block - removes any mask on the main mask where the filter masks overlays it
+
+## Importing generated mask as editable
 
