@@ -38,6 +38,7 @@ Orange - lighter orange color is more dst than src face are in the angle group
 Teal - lighter teal color is more src than dst face are in the angle group
 
 If there is a single set on the graph the lighter the color is, the more faces are in that angle group.
+<br/>
 
 **Bottom bar**
 
