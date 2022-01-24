@@ -1,4 +1,4 @@
-**Set creator is a future tool for set creation and analysis.**
+**Set creator is a tool for set creation and analysis.**
 
 Currently it only has set angle data comparison. To see the option of opening set creation, the directory has to be set as face and saved into the project database. Image containers opened in set creator are in read-only mode and you can only delete faces.  
 ![Set Creator](images/set_creator/set_c.png)
