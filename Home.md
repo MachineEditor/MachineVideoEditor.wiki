@@ -1,4 +1,4 @@
-# Welcome to Machine Video Editor wiki.
+**Welcome to Machine Video Editor wiki.**
 
 MVE is a free, community supported tool for deepfake project management from data gathering to compositing, it fully supports DeepFaceLab and data format, more supported projects are planned in the future.
 
