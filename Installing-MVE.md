@@ -1,5 +1,5 @@
 ## Installing MVE
-1. download [Windows version 0.8.0](https://drive.google.com/file/d/14q3opqe1C4v9eqBO9Zgz1CC9lNrSO4of/view?usp=sharing) or [Linux version](https://drive.google.com/file/d/153Pi4HsC7xsdHrKDa3K52vN2c7wV_CLC/view?usp=sharing)
+1. download [Windows version 0.8.0](https://drive.google.com/file/d/14q3opqe1C4v9eqBO9Zgz1CC9lNrSO4of/view?usp=sharing) or [Linux version 0.8.0](https://drive.google.com/file/d/153Pi4HsC7xsdHrKDa3K52vN2c7wV_CLC/view?usp=sharing)
 2. extract using your favourite archiver (ie [7-Zip](https://www.7-zip.org/))<br/>
 **Note:** please make sure there's no spaces in the path when you extract MVE from the zip archive, as a space in the path can cause issues with some of the functionality
 
