@@ -33,6 +33,7 @@ https://github.com/MachineEditor/MachineVideoEditor/wiki/Set-Creator
 
 ## Segmentation Editor
 Segmentation editor is used for drawing and editing segmentation face masks.
+
 **Links:**
 * For more information check out its dedicated page on this wiki:  
 https://github.com/MachineEditor/MachineVideoEditor/wiki/Segmentation-Editor
