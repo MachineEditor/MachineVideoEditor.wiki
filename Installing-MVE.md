@@ -5,12 +5,13 @@
 ## Installing MVE
 1. download [Windows version 0.8.0](https://drive.google.com/file/d/14q3opqe1C4v9eqBO9Zgz1CC9lNrSO4of/view?usp=sharing) or [Linux version 0.8.0](https://drive.google.com/file/d/153Pi4HsC7xsdHrKDa3K52vN2c7wV_CLC/view?usp=sharing)
 2. extract using your favourite archiver (ie [7-Zip](https://www.7-zip.org/))<br/>
-**Note:** please make sure there's no spaces in the path when you extract MVE from the zip archive, as a space in the path can cause issues with some of the functionality <br/>  
+**Note:** please make sure there's no spaces in the path when you extract MVE from the zip archive, as a space in the path can cause issues with some of the functionality
+<br/>
 **To see all available versions, join [MVE discord](https://discord.gg/KBQB8x9K5c) and visit `#mve-releases` channel**
 
 ### Running MVE
 On Windows, simply double click `Machine Video Editor.exe`  
-On **Linux**, go to Terminal and use `./machine-video-editor`
+On **Linux**, go to Terminal, navigate to the directory you extracted to, and use `./machine-video-editor`
 <br/>
 
 ## Installing needed dependencies
