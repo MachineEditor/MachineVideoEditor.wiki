@@ -5,7 +5,7 @@ The plan is to expand this page in the future with more examples.
 ***
 
 ## _MVE from scratch_ tutorial
-[Machine Video Editor: From Scratch Tutorial](https://www.youtube.com/watch?v=1lhtGVnom9A), video by  Jackmjedi <br/>
+[Machine Video Editor: From Scratch Tutorial](https://www.youtube.com/watch?v=1lhtGVnom9A), video by  **Jackmjedi** <br/>
 Check the useful Timestamps in the video's description
 
 ***
