@@ -5,7 +5,8 @@ To access this component left click on a video file in the project tree.
 * [Video showcasing the use of Video Extractor](https://streamable.com/6u5waw)
 
 ### Notes
-* Video player and extractor are limited in formats and codecs they can extract from and/or play to the ones that work in Chrome web browser (h264, VP8, and similar) 
+* Video player and extractor are limited in formats and codecs they can extract from and/or play to the ones that work in Chrome web browser:
+![Supported formats](https://cdn.discordapp.com/attachments/730635590185254974/955863919283552286/unknown.png)  
 * If you want the extracted frames to be formatted as a numerical sequence (ie 00001.png, 00002.png, etc) you need to go into File settings and change the padding at the bottom to 5 or the length of files you want. This should be automatically set for new users, don’t forget to set the same when using a rename function.  
 ![padding](images/video_extractor/cut_copy.png)
 
