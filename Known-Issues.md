@@ -1,8 +1,13 @@
 Here you'll find the known issues in MVE for versions so far
 
+## 0.8.1
+* Nvidia Face Similarity sort is not working
+> possible workaround: use a different version (ie 0.8.0)
+ <br/>
+
 ## 0.8.0
 * starting plugins does not work (but they can be installed)
-> possible workaround: go to plugins directory `MachineVideoEditor-0.8.0-win\resources\external\plugins` and edit the configuration file `plugins.info` using a text editor, to include `"pluginType":"container"` <br/>
+> workaround: go to plugins directory `MachineVideoEditor-0.8.0-win\resources\external\plugins` and edit the configuration file `plugins.info` using a text editor, to include `"pluginType":"container"` <br/>
 example: `"codeFolder":"DFDNet\project","pluginType":"container","configFilePath":"DFDNet\config.info"`
 * turning off network align and editing will make the alignments jump the right edge of the frame
 > possible workaround: before turning off network align, save Face Data, and restart MVE
