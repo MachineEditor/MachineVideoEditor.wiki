@@ -30,4 +30,5 @@ example: `"codeFolder":"DFDNet\project","pluginType":"container","configFilePath
 * Plugin installation and use from MVE not working
 > install those tools separately <br/>
 [partially fixed in 0.8.0]
+* approximate doesn't work
  <br/>
