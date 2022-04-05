@@ -3,7 +3,7 @@
 An example:
 Say you have frames that have multiple people in them and extract faces from those frames, but you're only interested in one of the people from frames. You could now use Face Similarity sort to easily remove other people's faces from your set. 
 
-**note:_ all the pictures on this page are made in MVE 0.7.9_**
+**note: _all the pictures on this page are made in MVE 0.7.9_**
 
 
 ## Starting Face Similarity sort
