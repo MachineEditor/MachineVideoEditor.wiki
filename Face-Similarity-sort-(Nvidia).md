@@ -1,5 +1,3 @@
-Face Similarity sort is based on a VGG Face Descriptor implementation from [Keras-VGGFace2-ResNet50](https://github.com/WeidiXie/Keras-VGGFace2-ResNet50).  It is available under [Creative Commons Attribution License](https://creativecommons.org/licenses/by-nc/4.0/).
-
 **Face Similarity** sort is used to sort pictures containing Faces based on how similar they are between each other, which can help in data preparation for DFL use.
 
 An example:
@@ -37,3 +35,8 @@ Please note the increase in number of pictures in frames, and the significant re
 
 
 ...to be continued...
+
+
+
+***
+Face Similarity sort is based on a VGG Face Descriptor implementation from [Keras-VGGFace2-ResNet50](https://github.com/WeidiXie/Keras-VGGFace2-ResNet50).  It is available under [Creative Commons Attribution License](https://creativecommons.org/licenses/by-nc/4.0/).
