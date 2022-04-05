@@ -54,14 +54,11 @@ The two main options are located at the bottom of the interface:
 * **Process** - executes deletion of groups you marked with `Delete`, returns to regular MVE interface, and makes all the pictures from groups marked with `Select` selected (they get the green border, same as if you mouse clicked them)
 Be sure that only groups you 100% want to delete are marked with `Delete` when clicking `Process` as there is no Undo button.
 
-Once you close the **Frame Group Viewer**, either by clicking `Close` or `Process` you can come back to this screen (without needing to re-run the sort) by clicking `Open groups window` at the top of the regular interface.  
+Once you close the **Frame Group Viewer**, either by clicking `Close` or `Process` you can come back to this screen (without needing to re-run the sort) by clicking `Open groups window`, which is the rightmost button at the top of the regular interface.  
 The button in question is highlighted in the following picture:  
 ![image_2022-04-05_135234](https://user-images.githubusercontent.com/89796584/161747991-9d21f4b5-7bf4-49d4-88ec-ba1c0727d7e8.png)
 <br/>
 <br/>
-
-
-...to be continued...
 
 
 
