@@ -3,6 +3,7 @@ Here you'll find the known issues in MVE for versions so far
 ## 0.8.1
 * Nvidia Face Similarity sort is not working
 > possible workaround: use a different version (ie 0.7.9)
+[fixed in 0.8.1.1]
  <br/>
 
 ## 0.8.0
