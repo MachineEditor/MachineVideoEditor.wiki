@@ -1,13 +1,14 @@
-**Notice:** MVE with all the dependencies will take close to 10GB of drive space, so make sure you have enough space available.  <br/>
+**Notice:** MVE with all the dependencies will take around 10GB of drive space, so make sure you have enough space available.  <br/>
 
 ***
 
 ## Installing MVE
-1. download [Windows version 0.8.0](https://drive.google.com/file/d/14q3opqe1C4v9eqBO9Zgz1CC9lNrSO4of/view?usp=sharing) or [Linux version 0.8.0](https://drive.google.com/file/d/153Pi4HsC7xsdHrKDa3K52vN2c7wV_CLC/view?usp=sharing)
+1. download [Windows version 0.8.1.1](https://drive.google.com/file/d/1Qhj4HOmmvQrKH8To_gDGQpKhvzEU7IzM/view?usp=sharing) or [Linux version 0.8.1.1](https://drive.google.com/file/d/1vJ3bj18fe86OIigQHrb3fUsbz33pc2Jw/view?usp=sharing)
 2. extract using your favourite archiver (ie [7-Zip](https://www.7-zip.org/))<br/>
 **Note:** please make sure there's no spaces in the path when you extract MVE from the zip archive, as a space in the path can cause issues with some of the functionality
 
 **To see all available versions, join [MVE discord](https://discord.gg/KBQB8x9K5c) and visit `#mve-releases` channel** 
+
 
 ### Running MVE
 On Windows, simply double click `Machine Video Editor.exe`  
@@ -34,3 +35,12 @@ To do that, go to **File > Settings** and under "DFL build folder" use your expl
 
 
 **Congratulations, you are now ready to use MVE!** :) 
+ <br/>
+ <br/>
+
+## Updating MVE
+If you already have MVE installed and configured, with all dependencies installed, you can simplify the process of updating to the new version by using the **Update** feature:  
+* download the latest release, found on [MVE discord](https://discord.gg/KBQB8x9K5c) in `#mve-releases` channel, as a `*.zip` file
+* start your already installed MVE and go to `Help > Update`
+* guide your file manager to the correct zip file and click Update, as seen in the picture below:  
+![image_2022-04-29_111911643](https://user-images.githubusercontent.com/89796584/165917681-7ae9994c-801e-4527-9b36-fcc1b960dfc4.png)
