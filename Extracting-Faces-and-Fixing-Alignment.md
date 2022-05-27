@@ -24,7 +24,16 @@ This action will also quite often result in many unwanted or low quality Faces, 
 <br/>
 
 ## Setting Faces to Parent Frames
+After you have removed unwanted pictures from your Faces, it is time to set them to their Parent Frames.  
+![set_to_parent_frames](https://user-images.githubusercontent.com/89796584/170744587-e079150c-1aa6-4eca-bd00-66050e69f638.png)
 
+1. open `Detection Management` from the side-menu
+2. make sure `Face` is selected from the dropdown menu
+3. if Parent Frame folder is not already set, click to point to the correct directory
+4. put a checkmark on _Set faces to parent frames_
+5. once all settings have been selected, click **Import face data**
+
+This will take some time, but it is much faster than Extracting Faces.
 
 <br/>
 
