@@ -1,0 +1,41 @@
+One of the main goals of MVE is to ease data preparation, and that starts with getting Face images, curating the set, and fixing problematic alignments.
+
+---
+
+## Extracting Faces (first time)
+After setting up your work directory (`File > Open Folder`), the first thing you need to do is open your Frames (usually extracted from your Video file) by clicking Open Images, like in the picture below  
+![open_frames](https://user-images.githubusercontent.com/89796584/170735929-cbee24e8-788c-42ea-a5e5-4b331723dc09.png)
+
+Once your Frames are open, click on the 2nd button from the top in the side-menu on the right (Detections):  
+![detections_sub-menu](https://user-images.githubusercontent.com/89796584/170736140-fef9ff01-69e0-407c-baf3-05b39ebe0be6.png)
+
+1. Detections button
+2. click this to select the directory in which your Faces will be extracted (that is usually `\Aligned`)
+3. select face type/size (**Half Face**, **Full Face**, **Whole Face**, or **Head**)
+4. type in the desired resolution for extracted faces, or leave default value of 512
+5. type in the desired `jpeg quality`, or leave the default value of 100 (max quality)
+6. type in the maximum amount of faces to be extracted per frame, or leave 0 for "all possible faces"
+7. select whether you want to run extraction on your CPU or your GPU
+8. once all settings have been selected, click **Extract**
+
+This action will usually take a lot of time, especially if you have a lot of Frames.  
+This action will also quite often result in many unwanted or low quality Faces, which you may want to curate by using something like [Face Similarity sort](https://github.com/MachineEditor/MachineVideoEditor/wiki/Face-Similarity-sort-(Nvidia))
+
+<br/>
+
+## Setting Faces to Parent Frames
+
+
+<br/>
+
+## Fixing Alignments
+
+
+<br/>
+
+## Re-extracting properly aligned Faces
+
+<br/>
+
+## Video Guide
+https://streamable.com/n0bpy9
