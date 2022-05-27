@@ -40,12 +40,13 @@ This will take some time, but it is much faster than Extracting Faces.
 ## Fixing Alignments
 _coming later; you can check the video guide below_
 
+### Video Guide
+[short video showing alignment fixing](https://streamable.com/n0bpy9)
+
 <br/>
 
 ## Re-extracting properly aligned Faces
-_coming later; you can check the video guide below_
+_coming later_
 
 <br/>
 
-## Video Guide
-https://streamable.com/n0bpy9
