@@ -25,7 +25,7 @@ This action will also quite often result in many unwanted or low quality Faces, 
 
 ## Setting Faces to Parent Frames
 After you have removed unwanted pictures from your Faces, it is time to set them to their Parent Frames.  
-![set_to_parent_frames](https://user-images.githubusercontent.com/89796584/170744587-e079150c-1aa6-4eca-bd00-66050e69f638.png)
+![set_to_parent_frames](https://user-images.githubusercontent.com/89796584/170749175-d682ea55-fee2-46da-8b94-0e0932c9bd86.png)
 
 1. open `Detection Management` from the side-menu
 2. make sure `Face` is selected from the dropdown menu
@@ -38,11 +38,12 @@ This will take some time, but it is much faster than Extracting Faces.
 <br/>
 
 ## Fixing Alignments
-
+_coming later; you can check the video guide below_
 
 <br/>
 
 ## Re-extracting properly aligned Faces
+_coming later; you can check the video guide below_
 
 <br/>
 
