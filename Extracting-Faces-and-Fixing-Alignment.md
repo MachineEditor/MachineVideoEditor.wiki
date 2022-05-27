@@ -10,7 +10,7 @@ Once your Frames are open, click on the 2nd button from the top in the side-menu
 ![detections_sub-menu](https://user-images.githubusercontent.com/89796584/170736140-fef9ff01-69e0-407c-baf3-05b39ebe0be6.png)
 
 1. Detections button
-2. click this to select the directory in which your Faces will be extracted (that is usually `\Aligned`)
+2. click to select the directory in which your Faces will be extracted (that is usually `\Aligned`)
 3. select face type/size (**Half Face**, **Full Face**, **Whole Face**, or **Head**)
 4. type in the desired resolution for extracted faces, or leave default value of 512
 5. type in the desired `jpeg quality`, or leave the default value of 100 (max quality)
@@ -45,8 +45,23 @@ _coming later; you can check the video guide below_
 
 <br/>
 
-## Re-extracting properly aligned Faces
-_coming later_
+## Exporting properly aligned Faces
+Once you are happy with the alignments, it is time to export Faces.  
+![exporting_faces](https://user-images.githubusercontent.com/89796584/170759530-ea8e20a3-f878-4de8-823c-05f0ad1abd1e.png)
+
+1. open `Detection Management` from the side-menu
+2. make sure `Video frame` is selected from the dropdown menu
+3. click to select the directory in which your Faces will be exported (that is usually `\Aligned`). **Warning** selecting a folder with existing images will delete all images before Export starts
+4. type in the desired resolution for your Face images
+5. select face type/size (**Half Face**, **Mid Face**, **Full Face**, **Whole Face**, or **Head**)
+6. type in the desired `jpeg quality`, or leave the default value of 1 (max quality). _1 here is the same as 100 in step 5 of Extracting Faces_
+7. once all settings have been selected, click **Export faces to images**
 
 <br/>
 
+---
+
+## Commonly confused terms
+* Extracting is the initial Face image creation
+* Exporting is from Frames that have had Faces set on them via `Set To Parent Frames`
+* Resolution in all the examples here asks for a single number between 256 and 2048. The actual resolution of the picture will be the same in both dimensions
