@@ -4,7 +4,7 @@ One of the main goals of MVE is to ease data preparation, and that starts with g
 
 ## Extracting Faces (first time)
 After setting up your work directory (`File > Open Folder`), the first thing you need to do is open your Frames (usually extracted from your Video file) by clicking Open Images, like in the picture below  
-![open_frames](https://user-images.githubusercontent.com/89796584/170735929-cbee24e8-788c-42ea-a5e5-4b331723dc09.png)
+![open_frames](https://user-images.githubusercontent.com/89796584/170742699-09a36570-3e6b-4008-8722-d3bded31aae2.png)
 
 Once your Frames are open, click on the 2nd button from the top in the side-menu on the right (Detections):  
 ![detections_sub-menu](https://user-images.githubusercontent.com/89796584/170736140-fef9ff01-69e0-407c-baf3-05b39ebe0be6.png)
