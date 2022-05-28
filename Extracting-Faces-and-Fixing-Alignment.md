@@ -38,10 +38,24 @@ This will take some time, but it is much faster than Extracting Faces.
 <br/>
 
 ## Fixing Alignments
-_coming later; you can check the video guide below_
+There's two main ways to fix bad alignments, with slightly different uses:
+* **Using Alignment Editor** - primarily for smaller tweaks
+* **deleting and then copying a face from one of the neighbors** - primarily for really bad alignments
+
+<br/>
+
+### Using Alignment Editor
+
+<br/>
+
+### Deleting and Copying Faces
+
+<br/>
+
+_work in progress; you can check the video guide below_
 
 ### Video Guide
-[short video showing alignment fixing](https://streamable.com/n0bpy9)
+[short video showing the full workflow for alignment fixing](https://streamable.com/n0bpy9) - includes most of the steps, from setting to Parent Frame, fixing alignments, and then Exporting fixed Faces
 
 <br/>
 
@@ -61,7 +75,7 @@ Once you are happy with the alignments, it is time to export Faces.
 
 ---
 
-## Commonly confused terms
-* Extracting is the initial Face image creation
-* Exporting is from Frames that have had Faces set on them via `Set To Parent Frames`
-* Resolution in all the examples here asks for a single number between 256 and 2048. The actual resolution of the picture will be the same in both dimensions
+## Some clarification
+* Commonly Extracting is the initial Face image creation amd Exporting is from Frames that have had Faces set on them via `Set To Parent Frames`, but many use the terms interchangeably
+* Resolution in all the settings here asks for a single number between 256 and 2048. The actual resolution of the picture will be the same in both dimensions (ie 512 x 512)
+* Heads use 3D alignment, all other Face Types use 2D alignment - because of that, if the original Extract was for Heads, you won't be able to Export anything other than Heads from Parent Frames, and vice versa: can't export heads if parents had a face with 2d alignments set
