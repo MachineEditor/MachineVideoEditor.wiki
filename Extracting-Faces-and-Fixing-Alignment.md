@@ -42,7 +42,7 @@ There's two main ways to fix bad alignments, with slightly different uses:
 * **Using Alignment Editor** - primarily for smaller tweaks
 * **deleting and then copying a face from one of the neighbors** - primarily for really bad alignments
 
-<br/>
+_work in progress; you can check the video guide below_
 
 ### Using Alignment Editor
 
@@ -51,8 +51,6 @@ There's two main ways to fix bad alignments, with slightly different uses:
 ### Deleting and Copying Faces
 
 <br/>
-
-_work in progress; you can check the video guide below_
 
 ### Video Guide
 [short video showing the full workflow for alignment fixing](https://streamable.com/n0bpy9) - includes most of the steps, from setting to Parent Frame, fixing alignments, and then Exporting fixed Faces
