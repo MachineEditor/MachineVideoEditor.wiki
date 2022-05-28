@@ -69,6 +69,8 @@ Once you are happy with the alignments, it is time to export Faces.
 6. type in the desired `jpeg quality`, or leave the default value of 1 (max quality). _1 here is the same as 100 in step 5 of Extracting Faces_
 7. once all settings have been selected, click **Export faces to images**
 
+This will take a lot of time, but it should be faster than Extracting Faces.
+
 <br/>
 
 ---
