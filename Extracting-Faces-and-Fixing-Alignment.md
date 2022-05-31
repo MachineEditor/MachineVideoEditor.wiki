@@ -45,6 +45,33 @@ There's two main ways to fix bad alignments, with slightly different uses:
 _work in progress; you can check the video guide below_
 
 ### Using Alignment Editor
+To open **Alignment Editor**
+1. open your Frames (after you have set Faces to them)
+2. right click on the face inside the green bounding box
+3. select **Edit Alignment** from the menu  
+![right_click_menu](https://user-images.githubusercontent.com/89796584/171130842-0008fd0c-bd91-4df3-a9b7-226e0d39b79d.png)
+
+Alternatively, in versions 0.8.1 and later you can CTRL+click on a face inside the green bounding box, and that will make **Quick Editor** go from preview mode to editable mode.
+
+
+You can now manipulate the Alignment dots in three ways:
+1. individually (drag & drop functionality)
+2. as a group
+3. or by using a network model
+
+First two of those options are also available inside **Quick Editor**.  
+![Quick_Editor](https://user-images.githubusercontent.com/89796584/171152511-89a9f14b-6e73-48be-9e70-30de7f052329.png)  
+> to disable Quick Editor from showing up when you hover over faces, go to Alignment Editor and remove the check mark from `Show Quick Editor on Hover`
+
+
+To select multiple alignment dots as a group, you have 3 basic options:
+* hold left click and move the mouse to select all dots within the square you draw
+* holding SHIFT + (CTRL) + clicking on dots
+* use the buttons or keyboard shortcuts for predefined groups (All, Outer, Nose, Mouth, etc)
+
+Picture showing predefined groups, and the option for selecting different colors for different groups (available from 0.8.2):  
+![predefined_groups](https://user-images.githubusercontent.com/89796584/171153260-7a64c45c-5218-4bc0-8c7b-a822d8aea665.png)
+
 
 <br/>
 
