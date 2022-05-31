@@ -7,7 +7,7 @@ After setting up your work directory (`File > Open Folder`), the first thing you
 ![open_frames](https://user-images.githubusercontent.com/89796584/170742699-09a36570-3e6b-4008-8722-d3bded31aae2.png)
 
 Once your Frames are open, click on the 2nd button from the top in the side-menu on the right (Detections):  
-![detections_sub-menu](https://user-images.githubusercontent.com/89796584/170736140-fef9ff01-69e0-407c-baf3-05b39ebe0be6.png)
+![detections_sub-menu](https://user-images.githubusercontent.com/89796584/171169518-d5f7f122-684c-4832-bfca-332b2d8ad4fc.png)
 
 1. Detections button
 2. click to select the directory in which your Faces will be extracted (that is usually `\Aligned`)
