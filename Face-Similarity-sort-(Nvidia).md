@@ -25,7 +25,7 @@ Important parts of this interface are:
 * Group threshold (marked in red; top-right corner)
 * grouped up pictures (one of the groups marked in orange; 12 groups showed in the picture, four per row in 3 rows)
 * group options - Delete, Select, and Show Group Faces (marked in yellow; each group has those 3 buttons)
-* slider up-down (marked in lime; one the right edge)
+* slider up-down (marked in lime; on the right edge)
 * main two options - Close, and Process (marked in blue; bottom-left)
 <br/>
 
