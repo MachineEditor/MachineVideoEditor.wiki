@@ -57,10 +57,13 @@ Be sure that only groups you 100% want to delete are marked with `Delete` when c
 Once you close the **Frame Group Viewer**, either by clicking `Close` or `Process` you can come back to this screen (without needing to re-run the sort) by clicking `Open groups window`, which is the rightmost button at the top of the regular interface.  
 The button in question is highlighted in the following picture:  
 ![image_2022-04-05_135234](https://user-images.githubusercontent.com/89796584/161747991-9d21f4b5-7bf4-49d4-88ec-ba1c0727d7e8.png)
-<br/>
+
 <br/>
 
+### Video showcase
+[Short video showing the use of Face Similarity Grouping](https://streamable.com/hh60wq)
 
+<br/>
 
 ***
-Face Similarity sort is based on a VGG Face Descriptor implementation from [Keras-VGGFace2-ResNet50](https://github.com/WeidiXie/Keras-VGGFace2-ResNet50).  It is available under [Creative Commons Attribution License](https://creativecommons.org/licenses/by-nc/4.0/).
+_Face Similarity sort is based on a VGG Face Descriptor implementation from [Keras-VGGFace2-ResNet50](https://github.com/WeidiXie/Keras-VGGFace2-ResNet50).  It is available under [Creative Commons Attribution License](https://creativecommons.org/licenses/by-nc/4.0/)._
