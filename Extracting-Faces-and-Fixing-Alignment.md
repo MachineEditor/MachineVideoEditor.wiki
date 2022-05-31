@@ -75,9 +75,9 @@ Picture showing predefined groups, and the option for selecting different colors
 <br/>
 
 ### Deleting and Copying Faces
-When alignment of a face is really bad, it might be worth completely removing it, and then copying it from one of the neighbors.
+When alignment of a face is really bad, it might be worth completely removing it, and then copying it from one of the neighbors. This can be especially useful for obstructed faces (if neighbors aren't obstructed).
 
-This can be done both from the main screen, or from within Alignment Editor.
+The deletion and copying of the faces can be done both from the main screen, or from within Alignment Editor.
 
 <br/>
 
