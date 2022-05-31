@@ -38,12 +38,10 @@ From left to right:
 ![spread](https://user-images.githubusercontent.com/89796584/171209182-f4a7d072-b50e-4a97-a2fd-212a9e20bda4.png)
 
 
-There is also a _minimize_ button to hide Face Graph (while still using its functionality) located on the left-edge of Face Graph:  
-![minimize](https://user-images.githubusercontent.com/89796584/171208003-c5b49241-c4cd-43c5-ab9a-5b4ba2cb8651.png)
+There is also a _**minimize**_ button to hide Face Graph (while still using its functionality) located on the left-edge of Face Graph, and once the Face Graph is minimized you can use a new button that appears next to the side-menu:  
+![minimize_maximize](https://user-images.githubusercontent.com/89796584/171210069-500e9fe4-d68f-46e9-ab5b-b87a5cd9f177.png)
 
-To re-open Face Graph after you minimized it, click on the button that is now next to the side-menu:  
-![image](https://user-images.githubusercontent.com/89796584/171208426-7de8d3c0-5017-426f-9c65-e90467fb2450.png)
+<br/>
 
-
-
-
+### Video showcase
+[Video showcasing the use of Face Graph](https://streamable.com/aq8iyn)
