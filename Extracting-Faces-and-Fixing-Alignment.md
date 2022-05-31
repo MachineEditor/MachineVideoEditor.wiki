@@ -71,7 +71,7 @@ To select multiple alignment dots as a group, you have 3 basic options:
 
 Picture showing predefined groups, and the option for selecting different colors for different groups (available from 0.8.2):  
 ![predefined_groups](https://user-images.githubusercontent.com/89796584/171153260-7a64c45c-5218-4bc0-8c7b-a822d8aea665.png)  
-> hint: you can see keyboard shortcuts when you hover over one of the options, or by clicking `Shortcut Help` button in the bottom of the screen
+> **hint:** you can see keyboard shortcuts when you hover over one of the options, or by clicking `Shortcut Help` button in the bottom of the screen
 
 
 <br/>
@@ -91,7 +91,7 @@ _to be continued_
 <br/>
 
 ## Exporting properly aligned Faces
-Once you are happy with the alignments, it is time to export Faces.  
+Once you are happy with the alignments, it is time to export Faces. That way, newly exported Faces will have proper alignments and be better suited for Training.  
 ![exporting_faces](https://user-images.githubusercontent.com/89796584/170759530-ea8e20a3-f878-4de8-823c-05f0ad1abd1e.png)
 
 1. open `Detection Management` from the side-menu
