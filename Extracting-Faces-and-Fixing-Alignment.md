@@ -105,7 +105,8 @@ After you copy a face, you should probably check it out, it may need some fine-t
 
 ## Exporting properly aligned Faces
 Once you are happy with the alignments, it is time to export Faces. That way, newly exported Faces will have proper alignments and be better suited for Training.  
-![exporting_faces](https://user-images.githubusercontent.com/89796584/170759530-ea8e20a3-f878-4de8-823c-05f0ad1abd1e.png)
+![exporting_faces](https://user-images.githubusercontent.com/89796584/171171250-89ba9a10-001e-443b-9612-aa0d1e6e0ccc.png)
+
 
 1. open `Detection Management` from the side-menu
 2. make sure `Video frame` is selected from the dropdown menu
