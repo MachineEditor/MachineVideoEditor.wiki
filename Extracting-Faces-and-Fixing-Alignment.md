@@ -42,8 +42,6 @@ There's two main ways to fix bad alignments, with slightly different uses:
 * **Using Alignment Editor** - primarily for smaller tweaks
 * **deleting and then copying a face from one of the neighbors** - primarily for really bad alignments
 
-_work in progress; you can check the video guide below_
-
 ### Using Alignment Editor
 To open **Alignment Editor**
 1. open your Frames (after you have set Faces to them)
@@ -83,18 +81,17 @@ This can be done both from the main screen, or from within Alignment Editor.
 
 <br/>
 
+If you want to remove a face from the Alignment Editor, click `Delete` button from the bottom, or use keyboard shortcut **Del**.  
 To remove a face from the the main screen - right click a face (inside the green bounding box) and select Delete.  
 ![right-click-delete](https://user-images.githubusercontent.com/89796584/171164885-60861dfc-f69c-414c-a063-93635875994c.png)  
 > please note that there is also `Delete Image`, and that one would permanently delete your Frame
 
-If you want to remove a face from the Alignment Editor, click `Delete` button from the bottom, or use keyboard shortcut **Del**
-
 <br/>
 
-To copy a face, there are several options:
+To **copy** a face, there are several options:
 * [main screen] right click on a frame with face, select `Copy Face`, right click on the frame where you deleted face > `Paste Face`
 * [main screen] right click on a frame where you deleted face > `Add Face` > either `Previous frame` or `Next frame` to copy from that one
-* [main screen] right click on a frame where you deleted face > `Approximate faces from neighbors`
+* [main screen] right click on a frame where you deleted face > `Approximate faces from neighbors` - this one requires both previous and next neighbor to have a face
 * [alignment editor] open a neighbor frame's face > click `Copy to Next` or `Copy To Previous` as needed
 
 After you copy a face, you should probably check it out, it may need some fine-tuning.
