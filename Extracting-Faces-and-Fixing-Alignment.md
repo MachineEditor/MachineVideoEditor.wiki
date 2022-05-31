@@ -51,9 +51,9 @@ To open **Alignment Editor**
 3. select **Edit Alignment** from the menu  
 ![right_click_menu](https://user-images.githubusercontent.com/89796584/171130842-0008fd0c-bd91-4df3-a9b7-226e0d39b79d.png)
 
-Alternatively, in versions 0.8.1 and later you can CTRL+click on a face inside the green bounding box, and that will make **Quick Editor** go from preview mode to editable mode.  
+Alternatively, in versions 0.8.0 and later you can CTRL+click on a face inside the green bounding box, and that will make **Quick Editor** go from preview mode to editable mode.  
 ![Quick_Editor](https://user-images.githubusercontent.com/89796584/171152511-89a9f14b-6e73-48be-9e70-30de7f052329.png)  
-> to disable Quick Editor from showing up when you hover over faces, go to Alignment Editor and remove the check mark from `Show Quick Editor on Hover`
+> to disable Quick Editor Preview (versions 0.8.1 or later) from showing up when you hover over faces, go to Alignment Editor and remove the check mark from `Show Quick Editor on Hover`
 
 
 You can now manipulate the Alignment dots in three ways:
