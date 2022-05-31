@@ -79,9 +79,25 @@ Picture showing predefined groups, and the option for selecting different colors
 ### Deleting and Copying Faces
 When alignment of a face is really bad, it might be worth completely removing it, and then copying it from one of the neighbors.
 
-This can be done both from the main menu, or from within Alignment Editor.
+This can be done both from the main screen, or from within Alignment Editor.
 
-_to be continued_
+<br/>
+
+To remove a face from the the main screen - right click a face (inside the green bounding box) and select Delete.  
+![right-click-delete](https://user-images.githubusercontent.com/89796584/171164885-60861dfc-f69c-414c-a063-93635875994c.png)  
+> please note that there is also `Delete Image`, and that one would permanently delete your Frame
+
+If you want to remove a face from the Alignment Editor, click `Delete` button from the bottom, or use keyboard shortcut **Del**
+
+<br/>
+
+To copy a face, there are several options:
+* [main screen] right click on a frame with face, select `Copy Face`, right click on the frame where you deleted face > `Paste Face`
+* [main screen] right click on a frame where you deleted face > `Add Face` > either `Previous frame` or `Next frame` to copy from that one
+* [main screen] right click on a frame where you deleted face > `Approximate faces from neighbors`
+* [alignment editor] open a neighbor frame's face > click `Copy to Next` or `Copy To Previous` as needed
+
+After you copy a face, you should probably check it out, it may need some fine-tuning.
 
 <br/>
 
