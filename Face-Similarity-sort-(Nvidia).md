@@ -60,8 +60,8 @@ The button in question is highlighted in the following picture:
 
 <br/>
 
-### Video showcase
-[Short video showing the use of Face Similarity Grouping](https://streamable.com/hh60wq)
+## Video showcase
+[Short video showing the use of Face Similarity Grouping](https://streamable.com/hh60wq) - recorded in one of the older versions of MVE
 
 <br/>
 
