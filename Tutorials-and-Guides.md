@@ -10,37 +10,6 @@ Check the useful Timestamps in the video's description
 
 ***
 
-## Video Extractor
-Video extractor or video editor is used primarily for video slicing and video data extraction.  
-To access this component left click on a video file in the project tree.
-
-**Links:**
-* For more information check out its dedicated page on this wiki:  
-https://github.com/MachineEditor/MachineVideoEditor/wiki/Video-Extractor  
-* [Video showcasing the use of Video Extractor](https://streamable.com/6u5waw)
-
-***
-
-## Set Creator
-Set creator is a tool for set creation and analysis.
-
-**Links:**
-* For more information check out its dedicated page on this wiki:  
-https://github.com/MachineEditor/MachineVideoEditor/wiki/Set-Creator
-* [Video showcasing Set Creator](https://streamable.com/kx7q2x)
-
-***
-
-## Segmentation Editor
-Segmentation editor is used for drawing and editing segmentation face masks.
-
-**Links:**
-* For more information check out its dedicated page on this wiki:  
-https://github.com/MachineEditor/MachineVideoEditor/wiki/Segmentation-Editor
-* [Video showcasing  Segmentation Editor](https://streamable.com/8yii4y)
-
-***
-
 ## Fixing XSeg workflow
 * Short video (at x4 speed) showcasing how to fix your XSeg masks: https://streamable.com/no5qhz
 
