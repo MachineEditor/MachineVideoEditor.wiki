@@ -51,7 +51,9 @@ To open **Alignment Editor**
 3. select **Edit Alignment** from the menu  
 ![right_click_menu](https://user-images.githubusercontent.com/89796584/171130842-0008fd0c-bd91-4df3-a9b7-226e0d39b79d.png)
 
-Alternatively, in versions 0.8.1 and later you can CTRL+click on a face inside the green bounding box, and that will make **Quick Editor** go from preview mode to editable mode.
+Alternatively, in versions 0.8.1 and later you can CTRL+click on a face inside the green bounding box, and that will make **Quick Editor** go from preview mode to editable mode.  
+![Quick_Editor](https://user-images.githubusercontent.com/89796584/171152511-89a9f14b-6e73-48be-9e70-30de7f052329.png)  
+> to disable Quick Editor from showing up when you hover over faces, go to Alignment Editor and remove the check mark from `Show Quick Editor on Hover`
 
 
 You can now manipulate the Alignment dots in three ways:
@@ -59,9 +61,7 @@ You can now manipulate the Alignment dots in three ways:
 2. as a group
 3. or by using a network model
 
-First two of those options are also available inside **Quick Editor**.  
-![Quick_Editor](https://user-images.githubusercontent.com/89796584/171152511-89a9f14b-6e73-48be-9e70-30de7f052329.png)  
-> to disable Quick Editor from showing up when you hover over faces, go to Alignment Editor and remove the check mark from `Show Quick Editor on Hover`
+First two of those options are also available inside **Quick Editor**.
 
 
 To select multiple alignment dots as a group, you have 3 basic options:
@@ -70,12 +70,18 @@ To select multiple alignment dots as a group, you have 3 basic options:
 * use the buttons or keyboard shortcuts for predefined groups (All, Outer, Nose, Mouth, etc)
 
 Picture showing predefined groups, and the option for selecting different colors for different groups (available from 0.8.2):  
-![predefined_groups](https://user-images.githubusercontent.com/89796584/171153260-7a64c45c-5218-4bc0-8c7b-a822d8aea665.png)
+![predefined_groups](https://user-images.githubusercontent.com/89796584/171153260-7a64c45c-5218-4bc0-8c7b-a822d8aea665.png)  
+> hint: you can see keyboard shortcuts when you hover over one of the options, or by clicking `Shortcut Help` button in the bottom of the screen
 
 
 <br/>
 
 ### Deleting and Copying Faces
+When alignment of a face is really bad, it might be worth completely removing it, and then copying it from one of the neighbors.
+
+This can be done both from the main menu, or from within Alignment Editor.
+
+_to be continued_
 
 <br/>
 
