@@ -101,7 +101,7 @@ After you copy a face, you should probably check it out, it may need some fine-t
 ### Video Guides
 [short video showing the full workflow for alignment fixing](https://streamable.com/n0bpy9) - includes most of the steps, from setting to Parent Frame, fixing alignments, and then Exporting fixed Faces
 
-[alignment helper and Quick Editor](https://streamable.com/wap6jn)
+[alignment helper and Quick Editor](https://streamable.com/wap6jn) - shows some of the new functionality from MVE 0.8.0 and later
 
 <br/>
 
@@ -122,9 +122,13 @@ This will take a lot of time, but it should be faster than Extracting Faces.
 
 <br/>
 
+Starting with MVE 0.8.2, it is also possible to fix/export a face directly on the Face image (as long as it has Parent Frame info, and Parent frame is available) - [you can see that showcased in this video](https://streamable.com/4iz53k)
+
+<br/>
+
 ---
 
 ## Some clarification
-* Commonly Extracting is the initial Face image creation amd Exporting is from Frames that have had Faces set on them via `Set To Parent Frames`, but many use the terms interchangeably
+* Commonly Extracting is the initial Face image creation and Exporting is from Frames that have had Faces set on them via `Set To Parent Frames`, but many use the terms interchangeably
 * Resolution in all the settings here asks for a single number between 256 and 2048. The actual resolution of the picture will be the same in both dimensions (ie 512 x 512)
 * Heads use 3D alignment, all other Face Types use 2D alignment - because of that, if the original Extract was for Heads, you won't be able to Export anything other than Heads from Parent Frames, and vice versa: can't export heads if parents had a face with 2d alignments set
