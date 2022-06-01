@@ -59,7 +59,7 @@ You can now manipulate the Alignment dots in three ways:
 2. as a group
 3. or by using a network model
 
-First two of those options are also available inside **Quick Editor**.
+First two of those options are directly available inside **Quick Editor**.
 
 
 To select multiple alignment dots as a group, you have 3 basic options:
@@ -98,8 +98,10 @@ After you copy a face, you should probably check it out, it may need some fine-t
 
 <br/>
 
-### Video Guide
+### Video Guides
 [short video showing the full workflow for alignment fixing](https://streamable.com/n0bpy9) - includes most of the steps, from setting to Parent Frame, fixing alignments, and then Exporting fixed Faces
+
+[alignment helper and Quick Editor](https://streamable.com/wap6jn)
 
 <br/>
 
