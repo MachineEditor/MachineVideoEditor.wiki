@@ -51,6 +51,8 @@ After you're done enhancing the sprite-sheet, use **Unpacker** to extract enhanc
 
 [Video showcasing how to use Remini Helper](https://streamable.com/qmafxx)
 
+<br/>
+
 ---
 
 ## Random useful notes
