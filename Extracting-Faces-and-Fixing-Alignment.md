@@ -71,6 +71,11 @@ Picture showing predefined groups, and the option for selecting different colors
 ![predefined_groups](https://user-images.githubusercontent.com/89796584/171153260-7a64c45c-5218-4bc0-8c7b-a822d8aea665.png)  
 > **hint:** you can see keyboard shortcuts when you hover over one of the options, or by clicking `Shortcut Help` button in the bottom of the screen
 
+<br/>
+
+**Important:** After you are done fixing alignments, make sure to save your changes by clicking the save button (_floppy icon_)  
+![save_icon](https://user-images.githubusercontent.com/89796584/171585249-ce374ee5-fee2-4d7e-a690-f6a352b95138.png)
+
 
 <br/>
 
