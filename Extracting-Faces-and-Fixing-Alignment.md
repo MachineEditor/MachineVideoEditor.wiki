@@ -42,6 +42,12 @@ There's two main ways to fix bad alignments, with slightly different uses:
 * **Using Alignment Editor** - primarily for smaller tweaks
 * **deleting and then copying a face from one of the neighbors** - primarily for really bad alignments
 
+
+**Important:** After you are done fixing alignments, make sure to save your changes by clicking the save button (_floppy icon_)  
+![save_icon](https://user-images.githubusercontent.com/89796584/171585249-ce374ee5-fee2-4d7e-a690-f6a352b95138.png)
+
+<br/>
+
 ### Using Alignment Editor
 To open **Alignment Editor**
 1. open your Frames (after you have set Faces to them)
@@ -70,12 +76,6 @@ To select multiple alignment dots as a group, you have 3 basic options:
 Picture showing predefined groups, and the option for selecting different colors for different groups (available from 0.8.2):  
 ![predefined_groups](https://user-images.githubusercontent.com/89796584/171153260-7a64c45c-5218-4bc0-8c7b-a822d8aea665.png)  
 > **hint:** you can see keyboard shortcuts when you hover over one of the options, or by clicking `Shortcut Help` button in the bottom of the screen
-
-<br/>
-
-**Important:** After you are done fixing alignments, make sure to save your changes by clicking the save button (_floppy icon_)  
-![save_icon](https://user-images.githubusercontent.com/89796584/171585249-ce374ee5-fee2-4d7e-a690-f6a352b95138.png)
-
 
 <br/>
 
