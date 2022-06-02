@@ -14,11 +14,13 @@ Check the useful Timestamps in the video's description
 * Short video (at x4 speed) showcasing how to fix your XSeg masks: https://streamable.com/no5qhz
 
 **Basics explained:**
-1. open your project directory (File > Open Folder)
-2. open your faces/heads (left click on Open Images in the project tree)
-3. load your embedded data (Detection Management > set to Face > **Import face data**)
-4. click to show XSeg masks
-5. find an image with problematic masks and open Face Editor (switch to Segmentation if it is at Landmarks)
+1. open your project directory (`File > Open Folder`)
+2. open your faces/heads (left click on **Open Images** in the project tree)
+3. load your embedded data (`Detection Management > set to Face > Import face data`)
+4. click to show **XSeg masks**  
+![show_xseg](https://user-images.githubusercontent.com/89796584/171593142-5bb1b72f-063b-4521-8b73-1d280578994b.png)
+5. find an image with a problematic mask and open Face Editor `right click > edit alignments`  
+> switch to `Segmentation` if `Landmarks` is the selected option at the top
 6. use Drawing Brush and/or Erase Brush and/or other tools to apply needed changes
 7. repeat for other problematic masks as needed
 8. click **Embed Mask Polygons** to save your changes
