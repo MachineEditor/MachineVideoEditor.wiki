@@ -2,13 +2,13 @@
 
 The plan is to expand this page in the future with more examples.
 
-***
+---
 
 ## _MVE from scratch_ tutorial
 [Machine Video Editor: From Scratch Tutorial](https://www.youtube.com/watch?v=1lhtGVnom9A), video by  **Jackmjedi** <br/>
 Check the useful Timestamps in the video's description
 
-***
+---
 
 ## Fixing XSeg workflow
 * Short video (at x4 speed) showcasing how to fix your XSeg masks: https://streamable.com/no5qhz
@@ -28,12 +28,28 @@ Check the useful Timestamps in the video's description
 12. click **Apply XSeg** in MVE - that will save the newly trained masks on your faces/heads
 13. if needed, repeat steps 3 to 12 again
 
-***
+---
 
 ## Blur Sort
 * Short video showcasing blur sort combined with grouping by yaw to sort same facial features (sort is not perfect, but it can help):  
 https://streamable.com/lubtab
 <br/>
+
+---
+
+## Remini helper
+Access it from **Data Augmentation** side-menu, by selecting `Remini Utils` from dropdown menu  
+![remini_utils](https://user-images.githubusercontent.com/89796584/171591155-075aab7e-5fd8-47a7-8e2d-04c090c8a447.png)
+
+**Packer** allows you to pack more Faces in a single sprite-sheet, so you need less uploads on the Remini web site.
+
+After you're done enhancing the sprite-sheet, use **Unpacker** to extract enhanced images.
+
+<br/>
+
+[Video showcasing how to use Remini Helper](https://streamable.com/qmafxx)
+
+---
 
 ## Random useful notes
  - unlisted shortcuts: delete selected images can with done with a DEL key and you can close the seg/align editor with ESC
