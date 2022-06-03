@@ -1,4 +1,4 @@
-**Face Similarity** sort is used to sort pictures containing Faces based on how similar they are between each other, which can help in data preparation for DFL use.
+**Face Similarity** sort is used to sort pictures containing Faces based on how similar they are to each other, which can help in data preparation for DFL use.
 
 An example:
 Say you have frames that have multiple people in them and extract faces from those frames, but you're only interested in one of the people from frames. You could now use Face Similarity sort to easily remove other people's faces from your set. 
