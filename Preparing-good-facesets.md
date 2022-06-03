@@ -51,7 +51,7 @@ _**Hint:**_ it is a good idea to keep videos/frames containing SRC subject, and 
 
 ## Downloading high-quality pictures
 You can also expand your facesets by getting high quality pictures online.  
-For example, you can use MVE's integrated Getty scrapper.
+For example, you can use MVE's integrated [Image Downloader](https://github.com/MachineEditor/MachineVideoEditor/wiki/Image-Downloader) to download high quality pictures from Getty.
 
 ---
 
