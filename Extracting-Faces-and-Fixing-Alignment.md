@@ -35,6 +35,19 @@ After you have removed unwanted pictures from your Faces, it is time to set them
 
 This will take some time, but it is much faster than Extracting Faces.
 
+
+### Removing unwanted faces from Frames
+DFL's face extraction some times results in the same face being extracted more than once from the same frame. It is also possible that another face (ie not from your subject) slipped through and is now set on the Frame.  
+In such cases, there's a relatively easy way to sort and remove those:
+1. Open your Frames (after you've set Faces to Parent Frames)
+2. click on `Filter` and select `Multiple Faces`  
+![filter_multiple_faces](https://user-images.githubusercontent.com/89796584/171865232-687aa562-27cf-45f6-840a-dbe85d17a267.png)
+3. right click on the **Face you want to keep** and click `Delete Others`
+
+Repeat 3. for each frame with unwanted extra faces before proceeding to the next step.
+
+Once you're done, you might want to click the Save button at the top.
+
 <br/>
 
 ## Fixing Alignments
@@ -43,7 +56,7 @@ There's two main ways to fix bad alignments, with slightly different uses:
 * **deleting and then copying a face from one of the neighbors** - primarily for really bad alignments
 
 
-**Important:** After you are done fixing alignments, make sure to save your changes by clicking the save button (_floppy icon_)  
+**Important:** After you are done fixing alignments, make sure to save your changes by clicking the Save Button (_floppy icon_) at the top  
 ![save_icon](https://user-images.githubusercontent.com/89796584/171585249-ce374ee5-fee2-4d7e-a690-f6a352b95138.png)
 
 <br/>
