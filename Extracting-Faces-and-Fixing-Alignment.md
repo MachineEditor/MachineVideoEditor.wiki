@@ -44,8 +44,7 @@ In such cases, there's a relatively easy way to sort and remove those:
 ![filter_multiple_faces](https://user-images.githubusercontent.com/89796584/171865232-687aa562-27cf-45f6-840a-dbe85d17a267.png)
 3. right click on the **Face you want to keep** and click `Delete Others`
 
-Repeat 3. for each frame with unwanted extra faces before proceeding to the next step.
-
+Repeat 3. for each frame with unwanted extra faces before proceeding to the next step.  
 Once you're done, you might want to click the Save button at the top.
 
 <br/>
