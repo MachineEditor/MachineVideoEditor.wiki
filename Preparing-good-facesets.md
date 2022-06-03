@@ -1,5 +1,6 @@
-Well prepared dataset is one of the most important components for any Machine Learning project, and it is very true for work with DFL as well.  
-Good dataset, or in our case - faceset, can often be more important than the model used or any of the other factors.
+Well prepared dataset is one of the most important components for any Machine Learning project, and it is very true for work with DFL as well. A good dataset, or in our case - faceset, can often be more important than the model used or any of the other factors.
+
+<br/>
 
 _**Please note:**_ These are just general guidelines. Every deep fake is different, there's always exceptions, and what worked for one project could not work for another project.
 
