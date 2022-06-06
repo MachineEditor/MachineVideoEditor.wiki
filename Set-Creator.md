@@ -32,12 +32,13 @@ When a face directory is added it will be available in the “Set directory list
 
 Graph shows face angle distributions over pitch and yaw. Hovering with over a rectangle angle group a mouse shows a tooltip with group information. By clicking on the group with filters those faces in the face containers, clicking again will remove the filter.
 
-**Color information:**  
-**Yellow** - src face available, no dst face  
-**Orange** - lighter orange color is more dst than src face are in the angle group  
-**Teal** - lighter teal color is more src than dst face are in the angle group
+**Color information:**
+* **Yellow** - SRC faces available, but no DST faces
+* **Orange** - more DST faces than SRC faces in this angle group
+* **Teal** - more SRC faces than DST faces in this angle group - this is what you should be aiming for
 
-If there is a single set on the graph the lighter the color is, the more faces are in that angle group.
+Lighter color shade signifies that there are more faces in that angle group, which is good.
+
 <br/>
 
 **Bottom bar**
