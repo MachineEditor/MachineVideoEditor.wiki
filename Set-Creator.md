@@ -1,7 +1,9 @@
-**Set creator is a tool for set creation and analysis.**
+**Set creator** is a tool for set creation and analysis.
 
-Currently it only has set angle data comparison. To see the option of opening set creation, the directory has to be set as face and saved into the project database. Image containers opened in set creator are in read-only mode and you can only delete faces.  
-![Set Creator](images/set_creator/set_c.png)
+---
+
+Currently it only has set angle data comparison. To see the option of opening set creation, the directory has to be set as face and saved into the project database. Image containers opened in the set creator are in read-only mode and you can delete faces, but not otherwise modify them.  
+![Set_Creator](images/set_creator/set_c.png)
 
 Face pose graph is a tool to find missing angle data in identity training and it’s grouped into sections by pitch and yaw, we do not look at roll since it should be negated in the extraction process and faces get realigned with roll equal to 0 or as close to possible. For best result of the angle graph analysis both sets should be cleaned of duplicates since the graph looks at the amount of faces for a given angle. If there are duplicates or very similar faces poses you have to be aware that you can skew the angle values to one side.  
 To remove duplicates you can use the Image filtering menu in the image viewer and use `filter similar`.
