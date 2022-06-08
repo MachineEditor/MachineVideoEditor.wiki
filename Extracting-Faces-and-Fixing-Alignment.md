@@ -3,6 +3,8 @@ One of the main goals of MVE is to ease data preparation, and that starts with g
 ---
 
 ## Extracting Faces (first time)
+> this step is basically the same if used via DFL bat files, or via MVE, except MVE provides a nice graphical interface for option selecting
+
 After setting up your work directory (`File > Open Folder`), the first thing you need to do is open your Frames (usually extracted from your Video file) by clicking Open Images, like in the picture below  
 ![open_frames](https://user-images.githubusercontent.com/89796584/170742699-09a36570-3e6b-4008-8722-d3bded31aae2.png)
 
@@ -50,6 +52,8 @@ Once you're done, you might want to click the Save button at the top.
 <br/>
 
 ## Fixing Alignments
+_**Important notice:**_ it is currently (as of MVE 0.8.2) not possible fixing 3D alignments used by Head. This only works for 2D alignments used by WF, FF, etc
+
 There's two main ways to fix bad alignments, with slightly different uses:
 * **Using Alignment Editor** - primarily for smaller tweaks
 * **deleting and then copying a face from one of the neighbors** - primarily for really bad alignments
