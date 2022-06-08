@@ -25,6 +25,8 @@ This action will also quite often result in many unwanted or low quality Faces, 
 
 <br/>
 
+---
+
 ## Setting Faces to Parent Frames
 After you have removed unwanted pictures from your Faces, it is time to set them to their Parent Frames.  
 ![set_to_parent_frames](https://user-images.githubusercontent.com/89796584/170749175-d682ea55-fee2-46da-8b94-0e0932c9bd86.png)
@@ -50,6 +52,8 @@ Repeat 3. for each frame with unwanted extra faces before proceeding to the next
 Once you're done, you might want to click the Save button at the top.
 
 <br/>
+
+---
 
 ## Fixing Alignments
 _**Important notice:**_ it is currently (up to and including MVE 0.8.2 which is currently the latest version) not possible fixing 3D alignments used by Head. This only works for 2D alignments used by WF, FF, etc
@@ -125,6 +129,8 @@ After you copy a face, you should probably check it out, it may need some fine-t
 [alignment helper and Quick Editor](https://streamable.com/wap6jn) - shows some of the new functionality from MVE 0.8.0 and later
 
 <br/>
+
+---
 
 ## Exporting properly aligned Faces
 Once you are happy with the alignments, it is time to export Faces. That way, newly exported Faces will have proper alignments and be better suited for Training.  
