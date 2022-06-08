@@ -52,7 +52,7 @@ Once you're done, you might want to click the Save button at the top.
 <br/>
 
 ## Fixing Alignments
-_**Important notice:**_ it is currently (as of MVE 0.8.2) not possible fixing 3D alignments used by Head. This only works for 2D alignments used by WF, FF, etc
+_**Important notice:**_ it is currently (up to and including MVE 0.8.2 which is currently the latest version) not possible fixing 3D alignments used by Head. This only works for 2D alignments used by WF, FF, etc
 
 There's two main ways to fix bad alignments, with slightly different uses:
 * **Using Alignment Editor** - primarily for smaller tweaks
