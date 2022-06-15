@@ -13,7 +13,7 @@ Some basic advice and definitions will be listed here.
 
 ## Terms and acronyms
 * subject(s) - the person(s) of interest for the project - the (two) people whose faces you want to swap
-* **SRC** - Source; the subject you want to put in the final video; marked blue on training graph
+* **SRC** - Source; the subject you want to put in the final video; marked blue on the training graph
 * **DST** - Destination; the subject you want to replace in the final video; marked yellow on the training graph
 
 ## More is better, but not always
