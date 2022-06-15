@@ -65,5 +65,21 @@ The button in question is highlighted in the following picture:
 
 <br/>
 
-***
+---
+
+## Face Similarity not working
+There have been reports recently (June 2022) of Face Similarity sort not working on fresh MVE installations. All identified cases were identified to be caused by issues with dependencies.
+
+Current workaround is explained on [MVE discord](https://discord.gg/KBQB8x9K5c), in `#support` channel, in the following message:  
+https://discord.com/channels/730623345288151060/730635590185254974/986259726369169449
+
+The solution is to:
+1. uninstall current dependencies
+2. replace the `environment.yml` file, with the one the developer upload in the previously linked message
+3. install dependencies
+
+<br/>
+
+---
+
 _Face Similarity sort is based on a VGG Face Descriptor implementation from [Keras-VGGFace2-ResNet50](https://github.com/WeidiXie/Keras-VGGFace2-ResNet50).  It is available under [Creative Commons Attribution License](https://creativecommons.org/licenses/by-nc/4.0/)._
