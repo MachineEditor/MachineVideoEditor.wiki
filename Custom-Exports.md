@@ -37,7 +37,8 @@ Once you are satisfied with the selected options and how the preview looks, clic
 <br/>
 
 ## Using custom exports
-Once you have set up your custom export(s), follow the steps from [this wiki article](https://github.com/MachineEditor/MachineVideoEditor/wiki/Extracting-Faces-and-Fixing-Alignment#exporting-properly-aligned-faces), except in the step 5 - select Custom. After that you will be presented with a new dropdown menu from which you select which of the saved custom exports you want to use.
+Once you have set up your custom export(s), follow the steps from [this wiki article](https://github.com/MachineEditor/MachineVideoEditor/wiki/Extracting-Faces-and-Fixing-Alignment#exporting-properly-aligned-faces), except in the step 5 - select Custom.  
+By selecting Custom, you will be presented with a new dropdown menu from which you select which of the saved custom exports you want to use.
 
 It will look something like this:  
 ![using_custom_export](https://user-images.githubusercontent.com/89796584/174045583-2f1cb6ed-2d6f-43a7-b70f-5fd8aa495fd0.png)
