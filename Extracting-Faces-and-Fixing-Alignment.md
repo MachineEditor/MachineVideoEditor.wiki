@@ -141,7 +141,8 @@ Once you are happy with the alignments, it is time to export Faces. That way, ne
 2. make sure `Video frame` is selected from the dropdown menu
 3. click to select the directory in which your Faces will be exported (that is usually `\Aligned`). **Warning** selecting a folder with existing images will delete all images before Export starts
 4. type in the desired resolution for your Face images
-5. select face type/size (**Half Face**, **Mid Face**, **Full Face**, **Whole Face**, or **Head**)
+5. select face type/size (**Half Face**, **Mid Face**, **Full Face**, **Whole Face**, or **Head**)  
+> it is also possible to use [Custom Exports](https://github.com/MachineEditor/MachineVideoEditor/wiki/Custom-Exports)
 6. type in the desired `jpeg quality`, or leave the default value of 1 (max quality). _1 here is the same as 100 in step 5 of Extracting Faces_
 7. once all settings have been selected, click **Export faces to images**
 
