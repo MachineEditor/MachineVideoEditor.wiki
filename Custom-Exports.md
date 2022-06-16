@@ -27,6 +27,8 @@ You should **always** do the following:
 3. enable `Use Custom Landmarks`
 4. make sure Landmarks 18-49 and 55 are enabled, and 50-54 and 56-68 are disabled
 
+<br/>
+
 **Hint:** changing options here will immediately show you what happens in the Preview window
 
 On the top is the field where you can name your custom export.  
