@@ -1,6 +1,11 @@
 Machine Video Editor allows you to set up your own **custom exports**, in addition to the ability to use standard DFL ones (like Whole Face, Full Face, etc).  
 To be able to use your custom export faces with DFL, make sure to use the [community DFL fork](https://github.com/MachineEditor/DeepFaceLab).
 
+**Important info:**  
+* Custom Export settings are saved in project database files (meaning you will need to set it up again for other projects).
+* when using custom exports for SRC and DST, the export settings need to be **exactly the same** for both sets
+
+---
 
 ## Setting up new custom exports
 First, either open your Faces and `Import face data`, or open your Frames that had Faces set to them, and enter the [Alignment Editor](https://github.com/MachineEditor/MachineVideoEditor/wiki/Extracting-Faces-and-Fixing-Alignment#using-alignment-editor) (`right click > Edit Alignments`).
@@ -53,3 +58,16 @@ By selecting Custom, you will be presented with a new dropdown menu from which y
 
 It will look something like this:  
 ![using_custom_export](https://user-images.githubusercontent.com/89796584/174045583-2f1cb6ed-2d6f-43a7-b70f-5fd8aa495fd0.png)
+
+<br/>
+
+## Applying XSeg masks to custom exports
+You can train XSeg masks on your regular Face images (WF, Head, etc), apply to those Face images, and then copy the masks to your custom-exported images.
+
+The procedure for that first starts with you opening your Faces (WF, Head, etc) that have XSeg masks applied to them and then:
+1. open Detection Management from the side menu
+2. set the directory where your custom-exported pictures are
+3. enable `Recalculate face data`
+4. click `Copy embedded data` (and wait while it does its thing)
+
+![applying_xseg_to_custom_exports](https://user-images.githubusercontent.com/89796584/174068140-cb9124fd-4349-4b5a-a019-cd3ee8ed2f3d.png)
