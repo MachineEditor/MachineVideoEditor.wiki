@@ -36,7 +36,8 @@ On the top is the field where you can name your custom export.
 **Horizontal Coordinate** moves the center of the picture left or right
 **Vertical Coordinate** is only used if you enable the checkmark for `Use Vertical Output`, additionally moves the center of the picture up or down
 
-> **Hints**
+
+**Hints**
 * you can have many custom exports defined, so naming them in a good way can save you time in the future
 * changing options here will immediately show you what happens in the Preview window
 * when creating new exports, check the preview of several different angle pictures to make sure you are not cutting out facial features you want included
