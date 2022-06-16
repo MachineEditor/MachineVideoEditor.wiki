@@ -16,7 +16,16 @@ Marked with a red box, from left to right options are:
 
 ### Custom face export setup
 Clicking on the **plus sign button** will open an interface like this:  
-![Custom_face_export_setup](https://user-images.githubusercontent.com/89796584/174041085-bbbee2a2-653c-4c68-92b7-02c35f45d046.png)
+![Custom_face_export_setup](https://user-images.githubusercontent.com/89796584/174061465-39a1c853-27a7-4042-99a5-ac4c1432cc44.png)
+
+**Important notice:**  
+You should **always** do the following:
+1. disable `Force Align`
+> its use is depreciated
+2. disable `Ignore Non Visible`
+> it is an experimental feature that is not consistent
+3. enable `Use Custom Landmarks`
+4. make sure Landmarks 18-49 and 55 are enabled, and 50-54 and 56-68 are disabled
 
 **Hint:** changing options here will immediately show you what happens in the Preview window
 
@@ -27,8 +36,6 @@ On the top is the field where you can name your custom export.
 **Vertical Percent Offset** moves the center of the picture up or down
 **Horizontal Coordinate** moves the center of the picture left or right
 **Vertical Coordinate** is only used if you enable the checkmark for `Use Vertical Output`, additionally moves the center of the picture up or down
-
-You can also force the extractor to ignore certain landmarks by enabling the checkmark `Use Custom Landmarks` and then removing checkmarks from some of some of the landmarks (a minimum of 3 are required).
 
 > **Hint** When creating new exports, check the preview of several different angle pictures to make sure you are not cutting out facial features you want included
 
