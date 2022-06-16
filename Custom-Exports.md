@@ -29,17 +29,17 @@ You should **always** do the following:
 
 <br/>
 
-**Hint:** changing options here will immediately show you what happens in the Preview window
-
-On the top is the field where you can name your custom export.  
-> you can have many custom exports defined, so naming them in a good way can save you time in the future
+On the top is the field where you can name your custom export.
 
 **Padding** is basically _zoom level_ - lower values will _zoom in more_
 **Vertical Percent Offset** moves the center of the picture up or down
 **Horizontal Coordinate** moves the center of the picture left or right
 **Vertical Coordinate** is only used if you enable the checkmark for `Use Vertical Output`, additionally moves the center of the picture up or down
 
-> **Hint** When creating new exports, check the preview of several different angle pictures to make sure you are not cutting out facial features you want included
+> **Hints**
+* you can have many custom exports defined, so naming them in a good way can save you time in the future
+* changing options here will immediately show you what happens in the Preview window
+* when creating new exports, check the preview of several different angle pictures to make sure you are not cutting out facial features you want included
 
 Once you are satisfied with the selected options and how the preview looks, click `Save` or `Save As`.
 
