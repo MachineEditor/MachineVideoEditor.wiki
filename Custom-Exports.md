@@ -2,7 +2,8 @@ Machine Video Editor allows you to set up your own **custom exports**, in additi
 To be able to use your custom export faces with DFL, make sure to use the [community DFL fork](https://github.com/MachineEditor/DeepFaceLab).
 
 **Important info:**  
-* Custom Export settings are saved in project database files (meaning you will need to set it up again for other projects).
+* Custom Export settings are saved in project database files (meaning you will need to set it up again for other projects)
+* Custom Exports use 2D Alignment Points - the Frames from which you Export will not work with Heads applied to them (Heads use 3D)
 * when using custom exports for SRC and DST, the export settings need to be **exactly the same** for both sets
 
 ---
