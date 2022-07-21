@@ -8,12 +8,12 @@ You can export a snapshot of your current model, train some more, export a new s
 
 ## Preparing model state history
 Before you can make use of the **Train Data Tracker**, you first need to export `model state history` by using `--gen-snapshot` flag.  
-For example, if using the `.bat` file for SAEHD training, it could look somethign like this:  
+For example, if using the `.bat` file for SAEHD training, it could look something like this:  
 (insert image)  
 As you can see in the picture, only lines 10 and 11 are different compared to `6) train SAEHD with auto-gen-conf.bat`
 
-For more information, visit the article on MVE-DFL fork wiki:
-<link>
+For more information, visit the article on MVE-DFL fork wiki:  
+[Exporting training data snapshots](https://github.com/MachineEditor/DeepFaceLab/wiki/Exporting-training-data-snapshots)
 
 ## Accessing Train Data Tracker
 To access this feature go to `Tools > DFL Train Data Tracker` from the main MVE menu (on top).
