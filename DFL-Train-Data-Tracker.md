@@ -66,14 +66,14 @@ The Face Graphs function exactly the same like you'd expect if you ever used [Fa
 For example, by selecting Yaw-60, Pitch 5 option on the graph, where it says 7 Faces, it will also show 7 faces (plus their model-generated images for current snapshot) on the left side of the screen  
 ![example_face_graph](https://user-images.githubusercontent.com/89796584/180169847-6ae6a384-91b2-43a8-b506-82acb7a76116.png)
 
+<br/>
 
 ### Timeline
-When you click on any of the faces in the bottom part of the interface, if Timeline is enabled (option 5 in the previous picture), you will see the Aligned Face + all the model-generated pictures that are exported in your snapshots.
+When you click on any of the faces in the bottom part of the interface, if Timeline is enabled (option 5 in the Interface Explained picture), you will see the Aligned Face + all the model-generated pictures that are exported in your snapshots. You can also customize which set samples will be shown (output and/or swap)
 
 An example pic:  
-![timeline](https://user-images.githubusercontent.com/89796584/180168153-b693aa97-cca1-40aa-84b4-a343bd461cc8.png)
-
-Please note that there is a horizontal scroll-bar at the bottom of Timeline, which you can use to see the pictures from all of your snapshots.
+![timeline](https://user-images.githubusercontent.com/89796584/180168153-b693aa97-cca1-40aa-84b4-a343bd461cc8.png)  
+> Please note that there is a horizontal scroll-bar at the bottom of Timeline, which you can use to see the pictures from all of your snapshots.
 
 
 
