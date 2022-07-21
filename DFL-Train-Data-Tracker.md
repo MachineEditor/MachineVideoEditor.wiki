@@ -36,7 +36,7 @@ You load the model state history by following these 3 simple steps:
 > it is the directory with `*_state_history` in its name and that has `config.json` in it, by default it is located within `model` directory
 3. click Load (and wait)
 
-> known issue: progress bar will not update until you left click anywhere within MVE, but that is just a visual issue - loading happens normally with or without the click.
+> **known issue:** progress bar will not update until you left click anywhere within MVE, but that is just a visual issue - loading happens normally with or without the click.
 
 <br/>
 
