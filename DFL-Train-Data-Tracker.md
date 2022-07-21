@@ -3,7 +3,8 @@ You can export a snapshot of your current model, train some more, export a new s
 
 <br/>
 
-**Please note:** This feature requires the use of the [community DFL fork](https://github.com/MachineEditor/DeepFaceLab), and is only available in MVE 0.9.0 or later.
+**Please note:**  
+This feature requires the use of the [community DFL fork](https://github.com/MachineEditor/DeepFaceLab), and is only available in MVE 0.9.0 or later.
 > currently this is only available in this branch: https://github.com/MachineEditor/DeepFaceLab/tree/training-state but it should be merged into main soon
 
 <br/>
