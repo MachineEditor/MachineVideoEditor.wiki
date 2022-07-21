@@ -72,7 +72,7 @@ For example, by selecting Yaw-60, Pitch 5 option on the graph, where it says 7 F
 When you click on any of the faces in the bottom part of the interface, if Timeline is enabled (option 5 in the Interface Explained picture), you will see the Aligned Face + all the model-generated pictures that are exported in your snapshots. You can also customize which set samples will be shown (output and/or swap)
 
 An example pic:  
-![timeline](https://user-images.githubusercontent.com/89796584/180168153-b693aa97-cca1-40aa-84b4-a343bd461cc8.png)  
+![timeline_example](https://user-images.githubusercontent.com/89796584/180171065-3c1230a5-084e-43ca-be17-964fad8a55df.png)  
 > Please note that there is a horizontal scroll-bar at the bottom of Timeline, which you can use to see the pictures from all of your snapshots.
 
 
