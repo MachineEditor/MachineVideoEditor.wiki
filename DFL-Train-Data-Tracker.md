@@ -25,7 +25,7 @@ For more information, visit the article on MVE-DFL fork wiki:
 ## Accessing Train Data Tracker
 To access this feature go to `Tools > DFL Train Data Tracker` from the main MVE menu (on top).
 
-You will be presented with a split screen interface:  
+You will be presented with, what looks like a split screen interface (but it's just open Side Panel):  
 ![ts_split_interface](https://user-images.githubusercontent.com/89796584/180162295-a4b81fb4-cdef-45c8-bee1-1fc1ce2b1394.png)
 
 And you start using the feature by loading the model state history (which you prepared following the steps mentioned [earlier in this article](https://github.com/MachineEditor/MachineVideoEditor/wiki/DFL-Train-Data-Tracker#preparing-model-state-history) or [via instructions from community DFL wiki article](https://github.com/MachineEditor/DeepFaceLab/wiki/Exporting-training-data-snapshots)).
