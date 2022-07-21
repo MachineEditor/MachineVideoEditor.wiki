@@ -49,15 +49,13 @@ Immediately it becomes obvious that the interface is split:
 * on the left side you can see the loaded set, and some of the options for selecting how you can see it (options 1-6)
 * on the right side (if option for Set Graphs (marked with number 9 in the picture) is selected) you can see the option for choosing which set is loaded, and two Face Graphs - one for distribution of faces based on their distribution per angle (same as regular [Heatmap](https://github.com/MachineEditor/MachineVideoEditor/wiki/Face-Graph-aka-Heatmap)), and one for distribution of average loss per angle 
 
-The six marked options on the left side in the picture are:
+The marked options in the picture are:
 1. select size of loaded faces below
 2. option to define custom image scales
 3. you can use several of the sort options on the faces
 4. dropdown for selecting which snapshot is previewed below
 5. checkmark for disabling timeline
 6. which pictures you want loaded in Timeline (output, swap, both, or none) in addition to aligned face
-
-The three marked options on the right side in the picture are:
 7. dropdown menu for selecting which set should be loaded: **dst** or **src**
 8. Unselect button - to reset your selection if you used any of the Set Graphs to limit set to only pictures that conform to your selected angles
 9. the option to display Set Graphs and Set selection in the first place
