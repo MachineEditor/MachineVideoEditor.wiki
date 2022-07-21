@@ -89,12 +89,12 @@ When you have multiple snapshots, the logic in which input files will be loaded 
 > You can see the exact location where it will search for input files if you open `config.json` file in a text editor.
 
 If you need to change the files in the original directories that the `config.json` points to (ie starting on another project), you can manually move/copy the input files in your oldest snapshot (and oldest in this context means the one with the lowest iteration number).  
-> you can see the iteration number of a snapshot within the `model_summary.json` file (which you can read in any text editor).  
+> you can see the iteration number of a snapshot within the `model_summary.json` file (which you can read in any text editor).
+
 For example, you would move/copy SRC input from `\workspace\data_src\aligned` into `\workspace\model\<model_name>_state_history\<oldest_snapshot>\src`
 
 <br/>
 
 Another use for the manual changes is if you changed the files during your training.  
 In such a case, you can put a copy of initial files in the oldest snapshot's directory, and then the new version of the files in the snapshot after the file change during training.
-
 
