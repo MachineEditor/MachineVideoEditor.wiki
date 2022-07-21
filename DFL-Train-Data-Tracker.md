@@ -45,9 +45,11 @@ You load the model state history by following these 3 simple steps:
 Once your model is loaded, you will be presented with an interface like this:  
 ![interface](https://user-images.githubusercontent.com/89796584/180165316-0bfb2f07-3973-4b1d-a78a-5b2614e4ef5c.png)
 
-Immediately it becomes obvious that the interface is split:
+Initially it looks like the interface is split:
 * on the left side you can see the loaded set, and some of the options for selecting how you can see it (options 1-6)
 * on the right side (if option for Set Graphs (marked with number 9 in the picture) is selected) you can see the option for choosing which set is loaded, and two Face Graphs - one for distribution of faces based on their distribution per angle (same as regular [Heatmap](https://github.com/MachineEditor/MachineVideoEditor/wiki/Face-Graph-aka-Heatmap)), and one for distribution of average loss per angle 
+
+But in reality, *left side* is the main side, and the *right side* is just side panel while it is open. You can close the side panel if you don't need it.
 
 The marked options in the picture are:
 1. select size of loaded faces below
