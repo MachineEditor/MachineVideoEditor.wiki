@@ -15,13 +15,13 @@ You will be presented with an interface like in the picture below (make sure tha
 ![Alignment_Editor](https://user-images.githubusercontent.com/89796584/174039832-40b3d4ba-9750-4695-9d98-a6ef39eba672.png)
 
 On the left side is the interface for editing alignments, while on the right you will see **Face Extraction Preview** and options for **Custom Extracts**.  
-Marked with a red box, from left to right options are:
+Marked with a red box, from left to right the options are:
 1. **plus sign** - new custom extract
 2. **cog wheel** - edit the selected custom extract
 3. **x mark** - delete the selected custom extract
 
 ### Custom face export setup
-Clicking on the **plus sign button** will open an interface like this:  
+Clicking on the **plus sign button** will open an interface like in the picture below:  
 ![Custom_face_export_setup](https://user-images.githubusercontent.com/89796584/174061465-39a1c853-27a7-4042-99a5-ac4c1432cc44.png)
 
 **Important notice:**  
@@ -57,7 +57,7 @@ Once you are satisfied with the selected options and how the preview looks, clic
 Once you have set up your custom export(s), follow the steps from [this wiki article](https://github.com/MachineEditor/MachineVideoEditor/wiki/Extracting-Faces-and-Fixing-Alignment#exporting-properly-aligned-faces), except in the step 5 - select Custom.  
 By selecting Custom, you will be presented with a new dropdown menu from which you select which of the saved custom exports you want to use.
 
-It will look something like this:  
+It will look like in the picture below:  
 ![using_custom_export](https://user-images.githubusercontent.com/89796584/174045583-2f1cb6ed-2d6f-43a7-b70f-5fd8aa495fd0.png)
 
 <br/>
