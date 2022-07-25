@@ -1,5 +1,5 @@
 Machine Video Editor allows you to set up your own **custom exports**, in addition to the ability to use standard DFL ones (like Whole Face, Full Face, etc).  
-To be able to use your custom export faces with DFL, make sure to use the [community DFL fork](https://github.com/MachineEditor/DeepFaceLab).
+To be able to use your custom export faces with DFL, make sure to use the [MVE-DFL fork](https://github.com/MachineEditor/DeepFaceLab).
 
 **Important info:**  
 * Custom Export settings are saved in project database files (meaning you will need to set it up again for other projects)
@@ -11,7 +11,7 @@ To be able to use your custom export faces with DFL, make sure to use the [commu
 ## Setting up new custom exports
 First, either open your Faces and `Import face data`, or open your Frames that had Faces set to them, and enter the [Alignment Editor](https://github.com/MachineEditor/MachineVideoEditor/wiki/Extracting-Faces-and-Fixing-Alignment#using-alignment-editor) (`right click > Edit Alignments`).
 
-You will be presented with an interface like this (make sure that Landmarks is selected):  
+You will be presented with an interface like in the picture below (make sure that Landmarks is selected):  
 ![Alignment_Editor](https://user-images.githubusercontent.com/89796584/174039832-40b3d4ba-9750-4695-9d98-a6ef39eba672.png)
 
 On the left side is the interface for editing alignments, while on the right you will see **Face Extraction Preview** and options for **Custom Extracts**.  
