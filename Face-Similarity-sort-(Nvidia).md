@@ -78,6 +78,9 @@ The solution is to:
 2. replace the `environment.yml` file, with the one the developer upload in the previously linked message
 3. install dependencies
 
+**UPDATE 23rd of July 2022:**  
+The updated `environment.yml` is included in MVE 0.8.2 and later. All fresh installations should have Face Similarity working again.
+
 <br/>
 
 ---
