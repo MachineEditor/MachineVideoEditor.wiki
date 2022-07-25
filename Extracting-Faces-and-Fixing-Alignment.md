@@ -49,14 +49,14 @@ In such cases, there's a relatively easy way to sort and remove those:
 3. right click on the **Face you want to keep** and click `Delete Others`
 
 Repeat 3. for each frame with unwanted extra faces before proceeding to the next step.  
-Once you're done, you might want to click the Save button at the top.
+Once you're done, you should click the **Save button** at the top.
 
 <br/>
 
 ---
 
 ## Fixing Alignments
-_**Important notice:**_ it is currently (up to and including MVE 0.8.2 which is currently the latest version) not possible fixing 3D alignments used by Head. This only works for 2D alignments used by WF, FF, etc
+_**Important notice:**_ it is currently (up to and including MVE 0.9.0 which is currently the latest version) not possible fixing 3D alignments used by Head. This only works for 2D alignments used by WF, FF, etc
 
 There's two main ways to fix bad alignments, with slightly different uses:
 * **Using Alignment Editor** - primarily for smaller tweaks
@@ -119,7 +119,7 @@ To **copy** a face, there are several options:
 * [main screen] right click on a frame where you deleted face > `Approximate faces from neighbors` - this one requires both previous and next neighbor to have a face
 * [alignment editor] open a neighbor frame's face > click `Copy to Next` or `Copy To Previous` as needed
 
-After you copy a face, you should probably check it out, it may need some fine-tuning.
+After you copy a face, you should check it out, it may need some fine-tuning.
 
 <br/>
 
