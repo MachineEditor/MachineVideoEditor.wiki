@@ -48,7 +48,7 @@ Filter buttons going from left to right
 
 ### Filter Operations
 ![Filter Operations](images/segmentation/filter_operations.png)  
-Add - sets the mask on the main mask where the filter has a mask
+Add - sets the mask on the main mask where the filter has a mask  
 Block - removes any mask on the main mask where the filter masks overlays it
 
 ## Importing generated masks for editing
