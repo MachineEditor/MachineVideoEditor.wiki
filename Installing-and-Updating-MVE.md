@@ -29,6 +29,14 @@ You will know everything is done once you get a message that a _conda_ environme
 ![done](images/install/done.png) <br/>
 and at that time you can click **Close**
 
+
+### updating the `Environment.yml` file with tighter dependency versions
+For MVE versions up to and including 0.9.0, if you're experiencing issues, you should update the `Environment.yml` file before installing dependencies.  
+1. if you have already installed dependencies - uninstall them via **Help > Install Dependencies > Remove** and close MVE afterwards
+2. replace the Environment file with the one found in MVE discord > #Support channel > pinned message from — 14/06/2022
+3. now install dependencies following standard instructions
+
+
 ## Linking DFL
 At this time, you should probably show your MVE where your DFL is installed.
 
