@@ -5,6 +5,7 @@ To be able to use your custom export faces with DFL, make sure to use the [MVE-D
 * Custom Export settings are saved in project database files (meaning you will need to set it up again for other projects)
 * Custom Exports use 2D Alignment Points - the Frames from which you Export will not work with Heads applied to them (Heads use 3D)
 * when using custom exports for SRC and DST, the export settings need to be **exactly the same** for both sets
+* if you have two different sets (one for training XSeg, and one with your custom export), make sure both sets are extracted from the same parent frames
 
 ---
 
