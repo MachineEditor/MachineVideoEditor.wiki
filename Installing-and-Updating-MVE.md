@@ -18,11 +18,11 @@ On **Linux**, go to Terminal, navigate to the directory you extracted to, and us
 
 ## Update 2026 for installing needed dependencies update
 
-**Windows** dependecies zip: [[text](https://drive.google.com/file/d/1M8oT2TMUgSmSe3v1iTDa5ljNuXnhdRdw/view?usp=drive_link)](https://drive.google.com/file/d/1M8oT2TMUgSmSe3v1iTDa5ljNuXnhdRdw/view?usp=drive_link)
+**Windows** dependecies zip: [https://drive.google.com/file/d/1M8oT2TMUgSmSe3v1iTDa5ljNuXnhdRdw/view?usp=drive_link](https://drive.google.com/file/d/1M8oT2TMUgSmSe3v1iTDa5ljNuXnhdRdw/view?usp=drive_link)
 
 Extract it in win-unpacked\resources\external, delete the conda folder first to be safe everything is overwritten
 
-**Linux** it will look for a system conda environment called 'mve-core'. Evironment can be installed with yml located at resources/external/python/scripts/environment.yml
+**Linux** it will look for a system conda environment called `mve-core`. Evironment can be installed with yml located at `resources/external/python/scripts/environment.yml`
 
 ## Installing needed dependencies
 When you first run MVE you will be asked to install **needed dependencies**
