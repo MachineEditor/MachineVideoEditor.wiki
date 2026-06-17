@@ -16,6 +16,14 @@ On Windows, simply double click `Machine Video Editor.exe`
 On **Linux**, go to Terminal, navigate to the directory you extracted to, and use `./machine-video-editor`
 <br/>
 
+## Update 2026 for installing needed dependencies update
+
+**Windows** dependecies zip: [[text](https://drive.google.com/file/d/1M8oT2TMUgSmSe3v1iTDa5ljNuXnhdRdw/view?usp=drive_link)](https://drive.google.com/file/d/1M8oT2TMUgSmSe3v1iTDa5ljNuXnhdRdw/view?usp=drive_link)
+
+Extract it in win-unpacked\resources\external, delete the conda folder first to be safe everything is overwritten
+
+**Linux** it will looks for a system conda environment called 'mve-core' with yml location being at resources/external/python/scripts/environment.yml
+
 ## Installing needed dependencies
 When you first run MVE you will be asked to install **needed dependencies**
 ![prompt](images/install/prompt.png) <br/>
